@@ -1,0 +1,74 @@
+[
+  {
+    "year": 2018,
+    "name": "bc-orders-2018.geojson",
+    "feature_count": 508,
+    "sha256": "27f1dd41d529643dd54e11aa3fac442e460d73f5ed7bc7679d645ecc815bed30",
+    "source_timestamp": "2026-12-31T20:21:26.409Z",
+    "download_url": "https://openmaps.gov.bc.ca/geo/pub/WHSE_HUMAN_CULTURAL_ECONOMIC.EMRG_ORDER_ALERT_AREAS_HIST_SP/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=pub%3AWHSE_HUMAN_CULTURAL_ECONOMIC.EMRG_ORDER_ALERT_AREAS_HIST_SP&outputFormat=application%2Fjson&srsName=EPSG%3A3005&count=10000&propertyName=EMRG_OAAH_SYSID%2CEVENT_TYPE%2CSTART_ORDER_DATE%2CEVENT_NAME%2CSHAPE&sortBy=EMRG_OAAH_SYSID&CQL_FILTER=EVENT_TYPE+%3D+%27Fire%27+AND+START_ORDER_DATE+%3E%3D+%272018-01-01%27+AND+START_ORDER_DATE+%3C+%272019-01-01%27",
+    "feature_sha256": "8de1aad3d152e77285d5523d5b278432cd7193d0150827116dbed742e3632f42"
+  },
+  {
+    "year": 2019,
+    "name": "bc-orders-2019.geojson",
+    "feature_count": 4,
+    "sha256": "ced70b01f5d4076c0605736df13f1f0e38fb95d9ef62db3ef60080cb7f395fd3",
+    "source_timestamp": "2026-12-31T20:21:25.875Z",
+    "download_url": "https://openmaps.gov.bc.ca/geo/pub/WHSE_HUMAN_CULTURAL_ECONOMIC.EMRG_ORDER_ALERT_AREAS_HIST_SP/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=pub%3AWHSE_HUMAN_CULTURAL_ECONOMIC.EMRG_ORDER_ALERT_AREAS_HIST_SP&outputFormat=application%2Fjson&srsName=EPSG%3A3005&count=10000&propertyName=EMRG_OAAH_SYSID%2CEVENT_TYPE%2CSTART_ORDER_DATE%2CEVENT_NAME%2CSHAPE&sortBy=EMRG_OAAH_SYSID&CQL_FILTER=EVENT_TYPE+%3D+%27Fire%27+AND+START_ORDER_DATE+%3E%3D+%272019-01-01%27+AND+START_ORDER_DATE+%3C+%272020-01-01%27",
+    "feature_sha256": "c5431aed9131f81c85664ad85057008ee8eaa70479511b14d6e27c7e4f47267d"
+  },
+  {
+    "year": 2020,
+    "name": "bc-orders-2020.geojson",
+    "feature_count": 14,
+    "sha256": "a015cff2f95c61e48d8759acb34f1c480822d3e8922e218e181ecf807de7dabb",
+    "source_timestamp": "2026-12-31T20:21:25.639Z",
+    "download_url": "https://openmaps.gov.bc.ca/geo/pub/WHSE_HUMAN_CULTURAL_ECONOMIC.EMRG_ORDER_ALERT_AREAS_HIST_SP/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=pub%3AWHSE_HUMAN_CULTURAL_ECONOMIC.EMRG_ORDER_ALERT_AREAS_HIST_SP&outputFormat=application%2Fjson&srsName=EPSG%3A3005&count=10000&propertyName=EMRG_OAAH_SYSID%2CEVENT_TYPE%2CSTART_ORDER_DATE%2CEVENT_NAME%2CSHAPE&sortBy=EMRG_OAAH_SYSID&CQL_FILTER=EVENT_TYPE+%3D+%27Fire%27+AND+START_ORDER_DATE+%3E%3D+%272020-01-01%27+AND+START_ORDER_DATE+%3C+%272021-01-01%27",
+    "feature_sha256": "d77fe508b7293fc77ef06d3879d5fcaee2090a471a1692cf5caa3fd35f300216"
+  },
+  {
+    "year": 2021,
+    "name": "bc-orders-2021.geojson",
+    "feature_count": 743,
+    "sha256": "5b7b4197daaf1162f3bb34d3e16b2fa2c19fbe157667bdd9748807dd3559778c",
+    "source_timestamp": "2026-12-31T20:21:29.758Z",
+    "download_url": "https://openmaps.gov.bc.ca/geo/pub/WHSE_HUMAN_CULTURAL_ECONOMIC.EMRG_ORDER_ALERT_AREAS_HIST_SP/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=pub%3AWHSE_HUMAN_CULTURAL_ECONOMIC.EMRG_ORDER_ALERT_AREAS_HIST_SP&outputFormat=application%2Fjson&srsName=EPSG%3A3005&count=10000&propertyName=EMRG_OAAH_SYSID%2CEVENT_TYPE%2CSTART_ORDER_DATE%2CEVENT_NAME%2CSHAPE&sortBy=EMRG_OAAH_SYSID&CQL_FILTER=EVENT_TYPE+%3D+%27Fire%27+AND+START_ORDER_DATE+%3E%3D+%272021-01-01%27+AND+START_ORDER_DATE+%3C+%272022-01-01%27",
+    "feature_sha256": "1fa6dca926a657d657f9ba9ab1c2d6a2b3c38b33b01b4ba037c89b43d0dc099e"
+  },
+  {
+    "year": 2022,
+    "name": "bc-orders-2022.geojson",
+    "feature_count": 58,
+    "sha256": "4188173771754d5eb909e1a0f702b6c9c53fc7301fea3a6fbeb723c232868c07",
+    "source_timestamp": "2026-12-31T20:21:29.375Z",
+    "download_url": "https://openmaps.gov.bc.ca/geo/pub/WHSE_HUMAN_CULTURAL_ECONOMIC.EMRG_ORDER_ALERT_AREAS_HIST_SP/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=pub%3AWHSE_HUMAN_CULTURAL_ECONOMIC.EMRG_ORDER_ALERT_AREAS_HIST_SP&outputFormat=application%2Fjson&srsName=EPSG%3A3005&count=10000&propertyName=EMRG_OAAH_SYSID%2CEVENT_TYPE%2CSTART_ORDER_DATE%2CEVENT_NAME%2CSHAPE&sortBy=EMRG_OAAH_SYSID&CQL_FILTER=EVENT_TYPE+%3D+%27Fire%27+AND+START_ORDER_DATE+%3E%3D+%272022-01-01%27+AND+START_ORDER_DATE+%3C+%272023-01-01%27",
+    "feature_sha256": "549dd42424c9d5006a34a7654b7d5f2c9508aa1c0e2538a3084585f43e9767e7"
+  },
+  {
+    "year": 2023,
+    "name": "bc-orders-2023.geojson",
+    "feature_count": 974,
+    "sha256": "de52630b57cbbfa43169133a66979b1e54c222f359e23f472d4ee26a8fbe415d",
+    "source_timestamp": "2026-12-31T20:21:29.902Z",
+    "download_url": "https://openmaps.gov.bc.ca/geo/pub/WHSE_HUMAN_CULTURAL_ECONOMIC.EMRG_ORDER_ALERT_AREAS_HIST_SP/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=pub%3AWHSE_HUMAN_CULTURAL_ECONOMIC.EMRG_ORDER_ALERT_AREAS_HIST_SP&outputFormat=application%2Fjson&srsName=EPSG%3A3005&count=10000&propertyName=EMRG_OAAH_SYSID%2CEVENT_TYPE%2CSTART_ORDER_DATE%2CEVENT_NAME%2CSHAPE&sortBy=EMRG_OAAH_SYSID&CQL_FILTER=EVENT_TYPE+%3D+%27Fire%27+AND+START_ORDER_DATE+%3E%3D+%272023-01-01%27+AND+START_ORDER_DATE+%3C+%272024-01-01%27",
+    "feature_sha256": "7fb01b4cef0fd6e79ddd9af5c0364ef68fdcc1278d874e6961e31a483899dda6"
+  },
+  {
+    "year": 2024,
+    "name": "bc-orders-2024.geojson",
+    "feature_count": 265,
+    "sha256": "e831bc6a671e5bc52a66754a9a1deb8eb3f2f7b4438dc20ca597463a65d252ae",
+    "source_timestamp": "2026-12-31T20:21:32.610Z",
+    "download_url": "https://openmaps.gov.bc.ca/geo/pub/WHSE_HUMAN_CULTURAL_ECONOMIC.EMRG_ORDER_ALERT_AREAS_HIST_SP/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=pub%3AWHSE_HUMAN_CULTURAL_ECONOMIC.EMRG_ORDER_ALERT_AREAS_HIST_SP&outputFormat=application%2Fjson&srsName=EPSG%3A3005&count=10000&propertyName=EMRG_OAAH_SYSID%2CEVENT_TYPE%2CSTART_ORDER_DATE%2CEVENT_NAME%2CSHAPE&sortBy=EMRG_OAAH_SYSID&CQL_FILTER=EVENT_TYPE+%3D+%27Fire%27+AND+START_ORDER_DATE+%3E%3D+%272024-01-01%27+AND+START_ORDER_DATE+%3C+%272025-01-01%27",
+    "feature_sha256": "52d5f59dfc3e887e194504a1d62701f14f715d591c25d1a4fda866df97c95cc1"
+  },
+  {
+    "year": 2025,
+    "name": "bc-orders-2025.geojson",
+    "feature_count": 87,
+    "sha256": "fec4e9665de5bee0dca12a39ac53bce9acde00ac0c84f2ac1bf7f352907bd711",
+    "source_timestamp": "2026-12-31T20:21:32.507Z",
+    "download_url": "https://openmaps.gov.bc.ca/geo/pub/WHSE_HUMAN_CULTURAL_ECONOMIC.EMRG_ORDER_ALERT_AREAS_HIST_SP/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=pub%3AWHSE_HUMAN_CULTURAL_ECONOMIC.EMRG_ORDER_ALERT_AREAS_HIST_SP&outputFormat=application%2Fjson&srsName=EPSG%3A3005&count=10000&propertyName=EMRG_OAAH_SYSID%2CEVENT_TYPE%2CSTART_ORDER_DATE%2CEVENT_NAME%2CSHAPE&sortBy=EMRG_OAAH_SYSID&CQL_FILTER=EVENT_TYPE+%3D+%27Fire%27+AND+START_ORDER_DATE+%3E%3D+%272025-01-01%27+AND+START_ORDER_DATE+%3C+%272026-01-01%27",
+    "feature_sha256": "ea5751989a3b8a33d045bfcc6a07eab50637f467d4ac843328a40905a057998e"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "archive_member": "NBAC_merged_1972_to_2025_20260513.dbf",
+  "dbf_sha256": "5c6db63883fa9c47c8c0fe65174a3cae3bc7fc87d282ecc7195965783f446363",
+  "standalone_sidecar_exact_match": true,
+  "records_reviewed": 52610,
+  "flag_true": 411,
+  "blank_unclassified": 52199,
+  "per_year_counts_match_filtered_geometry": true
+}

@@ -1,0 +1,847 @@
+{
+  "mixture_fit_years": [
+    2018,
+    2021
+  ],
+  "holdout_years": [
+    2022,
+    2025
+  ],
+  "mixture_probabilities": {
+    "uniform": 1.0,
+    "full_frequency": 0.0,
+    "recent_frequency": 0.0,
+    "mean_area": 0.0,
+    "quarter_reserve": 0.0
+  },
+  "mixture_fit_outcomes": [
+    "order_within_10km",
+    "order_at_anchor",
+    "mapped_overlap",
+    "mapped_at_least_1km2"
+  ],
+  "positive_order_part_years": {
+    "order_within_10km": {
+      "2018": 8,
+      "2020": 3,
+      "2021": 20,
+      "2022": 2,
+      "2023": 20,
+      "2024": 8,
+      "2025": 8
+    },
+    "order_at_anchor": {
+      "2021": 1,
+      "2023": 2,
+      "2024": 1
+    }
+  },
+  "comparisons": [
+    {
+      "first_test_year": 2018,
+      "last_test_year": 2021,
+      "policy": "uniform",
+      "outcome": "order_within_10km",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 31,
+      "expected_captured": 6.314815,
+      "fraction_captured": 0.2037037
+    },
+    {
+      "first_test_year": 2018,
+      "last_test_year": 2021,
+      "policy": "uniform",
+      "outcome": "order_at_anchor",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 1,
+      "expected_captured": 0.203704,
+      "fraction_captured": 0.2037037
+    },
+    {
+      "first_test_year": 2018,
+      "last_test_year": 2021,
+      "policy": "uniform",
+      "outcome": "mapped_overlap",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 100,
+      "expected_captured": 20.37037,
+      "fraction_captured": 0.2037037
+    },
+    {
+      "first_test_year": 2018,
+      "last_test_year": 2021,
+      "policy": "uniform",
+      "outcome": "mapped_at_least_1km2",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 22,
+      "expected_captured": 4.481481,
+      "fraction_captured": 0.2037037
+    },
+    {
+      "first_test_year": 2018,
+      "last_test_year": 2021,
+      "policy": "uniform",
+      "outcome": "new_area_near_order",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 0,
+      "expected_captured": 0.0,
+      "fraction_captured": null
+    },
+    {
+      "first_test_year": 2018,
+      "last_test_year": 2021,
+      "policy": "full_frequency",
+      "outcome": "order_within_10km",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 31,
+      "expected_captured": 14.5,
+      "fraction_captured": 0.46774194
+    },
+    {
+      "first_test_year": 2018,
+      "last_test_year": 2021,
+      "policy": "full_frequency",
+      "outcome": "order_at_anchor",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 1,
+      "expected_captured": 0.0,
+      "fraction_captured": 0.0
+    },
+    {
+      "first_test_year": 2018,
+      "last_test_year": 2021,
+      "policy": "full_frequency",
+      "outcome": "mapped_overlap",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 100,
+      "expected_captured": 46.166667,
+      "fraction_captured": 0.46166667
+    },
+    {
+      "first_test_year": 2018,
+      "last_test_year": 2021,
+      "policy": "full_frequency",
+      "outcome": "mapped_at_least_1km2",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 22,
+      "expected_captured": 14.666667,
+      "fraction_captured": 0.66666667
+    },
+    {
+      "first_test_year": 2018,
+      "last_test_year": 2021,
+      "policy": "full_frequency",
+      "outcome": "new_area_near_order",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 0,
+      "expected_captured": 0.0,
+      "fraction_captured": null
+    },
+    {
+      "first_test_year": 2018,
+      "last_test_year": 2021,
+      "policy": "recent_frequency",
+      "outcome": "order_within_10km",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 31,
+      "expected_captured": 13.666667,
+      "fraction_captured": 0.44086022
+    },
+    {
+      "first_test_year": 2018,
+      "last_test_year": 2021,
+      "policy": "recent_frequency",
+      "outcome": "order_at_anchor",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 1,
+      "expected_captured": 0.0,
+      "fraction_captured": 0.0
+    },
+    {
+      "first_test_year": 2018,
+      "last_test_year": 2021,
+      "policy": "recent_frequency",
+      "outcome": "mapped_overlap",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 100,
+      "expected_captured": 43.833333,
+      "fraction_captured": 0.43833333
+    },
+    {
+      "first_test_year": 2018,
+      "last_test_year": 2021,
+      "policy": "recent_frequency",
+      "outcome": "mapped_at_least_1km2",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 22,
+      "expected_captured": 14.5,
+      "fraction_captured": 0.65909091
+    },
+    {
+      "first_test_year": 2018,
+      "last_test_year": 2021,
+      "policy": "recent_frequency",
+      "outcome": "new_area_near_order",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 0,
+      "expected_captured": 0.0,
+      "fraction_captured": null
+    },
+    {
+      "first_test_year": 2018,
+      "last_test_year": 2021,
+      "policy": "mean_area",
+      "outcome": "order_within_10km",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 31,
+      "expected_captured": 14.0,
+      "fraction_captured": 0.4516129
+    },
+    {
+      "first_test_year": 2018,
+      "last_test_year": 2021,
+      "policy": "mean_area",
+      "outcome": "order_at_anchor",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 1,
+      "expected_captured": 0.0,
+      "fraction_captured": 0.0
+    },
+    {
+      "first_test_year": 2018,
+      "last_test_year": 2021,
+      "policy": "mean_area",
+      "outcome": "mapped_overlap",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 100,
+      "expected_captured": 37.0,
+      "fraction_captured": 0.37
+    },
+    {
+      "first_test_year": 2018,
+      "last_test_year": 2021,
+      "policy": "mean_area",
+      "outcome": "mapped_at_least_1km2",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 22,
+      "expected_captured": 14.0,
+      "fraction_captured": 0.63636364
+    },
+    {
+      "first_test_year": 2018,
+      "last_test_year": 2021,
+      "policy": "mean_area",
+      "outcome": "new_area_near_order",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 0,
+      "expected_captured": 0.0,
+      "fraction_captured": null
+    },
+    {
+      "first_test_year": 2018,
+      "last_test_year": 2021,
+      "policy": "quarter_reserve",
+      "outcome": "order_within_10km",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 31,
+      "expected_captured": 12.0,
+      "fraction_captured": 0.38709677
+    },
+    {
+      "first_test_year": 2018,
+      "last_test_year": 2021,
+      "policy": "quarter_reserve",
+      "outcome": "order_at_anchor",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 1,
+      "expected_captured": 0.0,
+      "fraction_captured": 0.0
+    },
+    {
+      "first_test_year": 2018,
+      "last_test_year": 2021,
+      "policy": "quarter_reserve",
+      "outcome": "mapped_overlap",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 100,
+      "expected_captured": 37.0,
+      "fraction_captured": 0.37
+    },
+    {
+      "first_test_year": 2018,
+      "last_test_year": 2021,
+      "policy": "quarter_reserve",
+      "outcome": "mapped_at_least_1km2",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 22,
+      "expected_captured": 13.0,
+      "fraction_captured": 0.59090909
+    },
+    {
+      "first_test_year": 2018,
+      "last_test_year": 2021,
+      "policy": "quarter_reserve",
+      "outcome": "new_area_near_order",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 0,
+      "expected_captured": 0.0,
+      "fraction_captured": null
+    },
+    {
+      "first_test_year": 2018,
+      "last_test_year": 2021,
+      "policy": "calibration_mix",
+      "outcome": "order_within_10km",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 31,
+      "expected_captured": 6.314815,
+      "fraction_captured": 0.2037037
+    },
+    {
+      "first_test_year": 2018,
+      "last_test_year": 2021,
+      "policy": "calibration_mix",
+      "outcome": "order_at_anchor",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 1,
+      "expected_captured": 0.203704,
+      "fraction_captured": 0.2037037
+    },
+    {
+      "first_test_year": 2018,
+      "last_test_year": 2021,
+      "policy": "calibration_mix",
+      "outcome": "mapped_overlap",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 100,
+      "expected_captured": 20.37037,
+      "fraction_captured": 0.2037037
+    },
+    {
+      "first_test_year": 2018,
+      "last_test_year": 2021,
+      "policy": "calibration_mix",
+      "outcome": "mapped_at_least_1km2",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 22,
+      "expected_captured": 4.481481,
+      "fraction_captured": 0.2037037
+    },
+    {
+      "first_test_year": 2018,
+      "last_test_year": 2021,
+      "policy": "calibration_mix",
+      "outcome": "new_area_near_order",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 0,
+      "expected_captured": 0.0,
+      "fraction_captured": null
+    },
+    {
+      "first_test_year": 2022,
+      "last_test_year": 2025,
+      "policy": "uniform",
+      "outcome": "order_within_10km",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 38,
+      "expected_captured": 7.740741,
+      "fraction_captured": 0.2037037
+    },
+    {
+      "first_test_year": 2022,
+      "last_test_year": 2025,
+      "policy": "uniform",
+      "outcome": "order_at_anchor",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 3,
+      "expected_captured": 0.611111,
+      "fraction_captured": 0.2037037
+    },
+    {
+      "first_test_year": 2022,
+      "last_test_year": 2025,
+      "policy": "uniform",
+      "outcome": "mapped_overlap",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 113,
+      "expected_captured": 23.018519,
+      "fraction_captured": 0.2037037
+    },
+    {
+      "first_test_year": 2022,
+      "last_test_year": 2025,
+      "policy": "uniform",
+      "outcome": "mapped_at_least_1km2",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 24,
+      "expected_captured": 4.888889,
+      "fraction_captured": 0.2037037
+    },
+    {
+      "first_test_year": 2022,
+      "last_test_year": 2025,
+      "policy": "uniform",
+      "outcome": "new_area_near_order",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 0,
+      "expected_captured": 0.0,
+      "fraction_captured": null
+    },
+    {
+      "first_test_year": 2022,
+      "last_test_year": 2025,
+      "policy": "full_frequency",
+      "outcome": "order_within_10km",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 38,
+      "expected_captured": 20.0,
+      "fraction_captured": 0.52631579
+    },
+    {
+      "first_test_year": 2022,
+      "last_test_year": 2025,
+      "policy": "full_frequency",
+      "outcome": "order_at_anchor",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 3,
+      "expected_captured": 2.0,
+      "fraction_captured": 0.66666667
+    },
+    {
+      "first_test_year": 2022,
+      "last_test_year": 2025,
+      "policy": "full_frequency",
+      "outcome": "mapped_overlap",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 113,
+      "expected_captured": 52.0,
+      "fraction_captured": 0.46017699
+    },
+    {
+      "first_test_year": 2022,
+      "last_test_year": 2025,
+      "policy": "full_frequency",
+      "outcome": "mapped_at_least_1km2",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 24,
+      "expected_captured": 14.0,
+      "fraction_captured": 0.58333333
+    },
+    {
+      "first_test_year": 2022,
+      "last_test_year": 2025,
+      "policy": "full_frequency",
+      "outcome": "new_area_near_order",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 0,
+      "expected_captured": 0.0,
+      "fraction_captured": null
+    },
+    {
+      "first_test_year": 2022,
+      "last_test_year": 2025,
+      "policy": "recent_frequency",
+      "outcome": "order_within_10km",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 38,
+      "expected_captured": 19.0,
+      "fraction_captured": 0.5
+    },
+    {
+      "first_test_year": 2022,
+      "last_test_year": 2025,
+      "policy": "recent_frequency",
+      "outcome": "order_at_anchor",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 3,
+      "expected_captured": 1.333333,
+      "fraction_captured": 0.44444444
+    },
+    {
+      "first_test_year": 2022,
+      "last_test_year": 2025,
+      "policy": "recent_frequency",
+      "outcome": "mapped_overlap",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 113,
+      "expected_captured": 56.0,
+      "fraction_captured": 0.49557522
+    },
+    {
+      "first_test_year": 2022,
+      "last_test_year": 2025,
+      "policy": "recent_frequency",
+      "outcome": "mapped_at_least_1km2",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 24,
+      "expected_captured": 12.333333,
+      "fraction_captured": 0.51388889
+    },
+    {
+      "first_test_year": 2022,
+      "last_test_year": 2025,
+      "policy": "recent_frequency",
+      "outcome": "new_area_near_order",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 0,
+      "expected_captured": 0.0,
+      "fraction_captured": null
+    },
+    {
+      "first_test_year": 2022,
+      "last_test_year": 2025,
+      "policy": "mean_area",
+      "outcome": "order_within_10km",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 38,
+      "expected_captured": 19.0,
+      "fraction_captured": 0.5
+    },
+    {
+      "first_test_year": 2022,
+      "last_test_year": 2025,
+      "policy": "mean_area",
+      "outcome": "order_at_anchor",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 3,
+      "expected_captured": 1.0,
+      "fraction_captured": 0.33333333
+    },
+    {
+      "first_test_year": 2022,
+      "last_test_year": 2025,
+      "policy": "mean_area",
+      "outcome": "mapped_overlap",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 113,
+      "expected_captured": 43.0,
+      "fraction_captured": 0.38053097
+    },
+    {
+      "first_test_year": 2022,
+      "last_test_year": 2025,
+      "policy": "mean_area",
+      "outcome": "mapped_at_least_1km2",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 24,
+      "expected_captured": 12.0,
+      "fraction_captured": 0.5
+    },
+    {
+      "first_test_year": 2022,
+      "last_test_year": 2025,
+      "policy": "mean_area",
+      "outcome": "new_area_near_order",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 0,
+      "expected_captured": 0.0,
+      "fraction_captured": null
+    },
+    {
+      "first_test_year": 2022,
+      "last_test_year": 2025,
+      "policy": "quarter_reserve",
+      "outcome": "order_within_10km",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 38,
+      "expected_captured": 15.0,
+      "fraction_captured": 0.39473684
+    },
+    {
+      "first_test_year": 2022,
+      "last_test_year": 2025,
+      "policy": "quarter_reserve",
+      "outcome": "order_at_anchor",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 3,
+      "expected_captured": 1.0,
+      "fraction_captured": 0.33333333
+    },
+    {
+      "first_test_year": 2022,
+      "last_test_year": 2025,
+      "policy": "quarter_reserve",
+      "outcome": "mapped_overlap",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 113,
+      "expected_captured": 42.75,
+      "fraction_captured": 0.37831858
+    },
+    {
+      "first_test_year": 2022,
+      "last_test_year": 2025,
+      "policy": "quarter_reserve",
+      "outcome": "mapped_at_least_1km2",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 24,
+      "expected_captured": 10.25,
+      "fraction_captured": 0.42708333
+    },
+    {
+      "first_test_year": 2022,
+      "last_test_year": 2025,
+      "policy": "quarter_reserve",
+      "outcome": "new_area_near_order",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 0,
+      "expected_captured": 0.0,
+      "fraction_captured": null
+    },
+    {
+      "first_test_year": 2022,
+      "last_test_year": 2025,
+      "policy": "calibration_mix",
+      "outcome": "order_within_10km",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 38,
+      "expected_captured": 7.740741,
+      "fraction_captured": 0.2037037
+    },
+    {
+      "first_test_year": 2022,
+      "last_test_year": 2025,
+      "policy": "calibration_mix",
+      "outcome": "order_at_anchor",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 3,
+      "expected_captured": 0.611111,
+      "fraction_captured": 0.2037037
+    },
+    {
+      "first_test_year": 2022,
+      "last_test_year": 2025,
+      "policy": "calibration_mix",
+      "outcome": "mapped_overlap",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 113,
+      "expected_captured": 23.018519,
+      "fraction_captured": 0.2037037
+    },
+    {
+      "first_test_year": 2022,
+      "last_test_year": 2025,
+      "policy": "calibration_mix",
+      "outcome": "mapped_at_least_1km2",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 24,
+      "expected_captured": 4.888889,
+      "fraction_captured": 0.2037037
+    },
+    {
+      "first_test_year": 2022,
+      "last_test_year": 2025,
+      "policy": "calibration_mix",
+      "outcome": "new_area_near_order",
+      "review_slots": 22,
+      "eligible_parts": 108,
+      "positives": 0,
+      "expected_captured": 0.0,
+      "fraction_captured": null
+    }
+  ],
+  "leave_one_year_out": [
+    {
+      "excluded_year": 2022,
+      "policy": "uniform",
+      "positives": 36,
+      "fraction_captured": 0.2037037
+    },
+    {
+      "excluded_year": 2022,
+      "policy": "full_frequency",
+      "positives": 36,
+      "fraction_captured": 0.52777778
+    },
+    {
+      "excluded_year": 2022,
+      "policy": "recent_frequency",
+      "positives": 36,
+      "fraction_captured": 0.5
+    },
+    {
+      "excluded_year": 2022,
+      "policy": "mean_area",
+      "positives": 36,
+      "fraction_captured": 0.5
+    },
+    {
+      "excluded_year": 2022,
+      "policy": "quarter_reserve",
+      "positives": 36,
+      "fraction_captured": 0.38888889
+    },
+    {
+      "excluded_year": 2022,
+      "policy": "calibration_mix",
+      "positives": 36,
+      "fraction_captured": 0.2037037
+    },
+    {
+      "excluded_year": 2023,
+      "policy": "uniform",
+      "positives": 18,
+      "fraction_captured": 0.2037037
+    },
+    {
+      "excluded_year": 2023,
+      "policy": "full_frequency",
+      "positives": 18,
+      "fraction_captured": 0.44444444
+    },
+    {
+      "excluded_year": 2023,
+      "policy": "recent_frequency",
+      "positives": 18,
+      "fraction_captured": 0.40740741
+    },
+    {
+      "excluded_year": 2023,
+      "policy": "mean_area",
+      "positives": 18,
+      "fraction_captured": 0.5
+    },
+    {
+      "excluded_year": 2023,
+      "policy": "quarter_reserve",
+      "positives": 18,
+      "fraction_captured": 0.31944444
+    },
+    {
+      "excluded_year": 2023,
+      "policy": "calibration_mix",
+      "positives": 18,
+      "fraction_captured": 0.2037037
+    },
+    {
+      "excluded_year": 2024,
+      "policy": "uniform",
+      "positives": 30,
+      "fraction_captured": 0.2037037
+    },
+    {
+      "excluded_year": 2024,
+      "policy": "full_frequency",
+      "positives": 30,
+      "fraction_captured": 0.56666667
+    },
+    {
+      "excluded_year": 2024,
+      "policy": "recent_frequency",
+      "positives": 30,
+      "fraction_captured": 0.56666667
+    },
+    {
+      "excluded_year": 2024,
+      "policy": "mean_area",
+      "positives": 30,
+      "fraction_captured": 0.5
+    },
+    {
+      "excluded_year": 2024,
+      "policy": "quarter_reserve",
+      "positives": 30,
+      "fraction_captured": 0.4
+    },
+    {
+      "excluded_year": 2024,
+      "policy": "calibration_mix",
+      "positives": 30,
+      "fraction_captured": 0.2037037
+    },
+    {
+      "excluded_year": 2025,
+      "policy": "uniform",
+      "positives": 30,
+      "fraction_captured": 0.2037037
+    },
+    {
+      "excluded_year": 2025,
+      "policy": "full_frequency",
+      "positives": 30,
+      "fraction_captured": 0.53333333
+    },
+    {
+      "excluded_year": 2025,
+      "policy": "recent_frequency",
+      "positives": 30,
+      "fraction_captured": 0.48888889
+    },
+    {
+      "excluded_year": 2025,
+      "policy": "mean_area",
+      "positives": 30,
+      "fraction_captured": 0.5
+    },
+    {
+      "excluded_year": 2025,
+      "policy": "quarter_reserve",
+      "positives": 30,
+      "fraction_captured": 0.44166667
+    },
+    {
+      "excluded_year": 2025,
+      "policy": "calibration_mix",
+      "positives": 30,
+      "fraction_captured": 0.2037037
+    }
+  ]
+}

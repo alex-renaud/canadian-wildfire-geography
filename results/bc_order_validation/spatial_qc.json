@@ -1,0 +1,50 @@
+[
+  {
+    "year": 2018,
+    "orders": 508,
+    "repaired_feature_ids": [],
+    "anchors_checked_by_direct_scan": 10
+  },
+  {
+    "year": 2019,
+    "orders": 4,
+    "repaired_feature_ids": [],
+    "anchors_checked_by_direct_scan": 10
+  },
+  {
+    "year": 2020,
+    "orders": 14,
+    "repaired_feature_ids": [],
+    "anchors_checked_by_direct_scan": 10
+  },
+  {
+    "year": 2021,
+    "orders": 743,
+    "repaired_feature_ids": [],
+    "anchors_checked_by_direct_scan": 10
+  },
+  {
+    "year": 2022,
+    "orders": 58,
+    "repaired_feature_ids": [],
+    "anchors_checked_by_direct_scan": 10
+  },
+  {
+    "year": 2023,
+    "orders": 974,
+    "repaired_feature_ids": [],
+    "anchors_checked_by_direct_scan": 10
+  },
+  {
+    "year": 2024,
+    "orders": 265,
+    "repaired_feature_ids": [],
+    "anchors_checked_by_direct_scan": 10
+  },
+  {
+    "year": 2025,
+    "orders": 87,
+    "repaired_feature_ids": [],
+    "anchors_checked_by_direct_scan": 10
+  }
+]
