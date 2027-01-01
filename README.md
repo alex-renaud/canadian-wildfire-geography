@@ -1,19 +1,19 @@
 # Canadian wildfire geography
 *Historical wildfire exposure, population centres, and evacuation networks in Canada, 1972-2025*
 
-# Overview
+## Overview
 This study examines spatial relationships between mapped burned areas, settlements, and transportation infrastructure across Canada. The central question is where fire has repeatedly reached the vicinity of population centres and what limitations and constraints must be considered when evaluating evacuation options.
 
 54 years of mapped burned-area records have been combined with census geography, road network data, archived evacuation orders, traffic observations, and documented historical incidents. Geospatial analysis and network-based evacuation scenarios are used to investigate both the distribution of exposure and the practical distinction between being near a fire, having a connected road network and reaching an available destination.
 
-# Research goals
+## Research goals
 - Describe the geographic and temporal distribution of mapped burned area overlap around population centres.
 - Test how exposure assessments change with the observation period, buffer distance, and minimum overlap area.
 - Examine the connectivity of selected road corridors and the effects of hypothetical disruptions, restrictions, demand, and throughput on modeled evacuation outcomes.
 - Compare intervention choices under different budgets and assumptions.
 - Use documented incidents and traffic to assess where model assumptions are supported, where they fail, and what additional field data is needed.
 
-# Design & methodology
+## Design & methodology
 | Component | Approach |
 | --- | --- |
 | Historical exposure | Intersect mapped burn perimeters with 10 km buffers around representative points for 1,030 fixed 2021 Census population-centre parts. Union overlapping burn geometries before measuring area. |
@@ -26,9 +26,9 @@ This study examines spatial relationships between mapped burned areas, settlemen
 
 The national exposure panel contains 55,620 centre-part/year records. A positive record means that at least one mapped perimeter overlaps a buffer in that year. These units are geographic screening units, not people, distinct towns, settlement boundaries, or evacuation catchments.
 
-# Key findings
+## Key findings
 
-1. Historical exposure varies with the definition used
+### 1. Historical exposure varies with the definition used
 
 | Exposure measure, 1972–2025 | Result |
 | --- | ---: |
@@ -39,13 +39,13 @@ The national exposure panel contains 55,620 centre-part/year records. A positive
 
 Under the definition of any-overlap, 2024 had the highest annual count, with 167 centre parts. At a minimum overlap of 1 km^2, 2023 becomes the highest count, with 31 parts. Excluding records marked as prescribed burns leaves the 523 and 161 headline counts unchanged, but reduces positive part-years from 2,309 to 2,287.
 
-2. Historical exposure is useful for screening, but has blind spots
+### 2. Historical exposure is useful for screening, but has blind spots
 
 At a fixed budget of 206 reviews (20% of the national panel), ranking centre parts by their preceding ten years of burn frequency captures roughly 56.0% of positive centre-part/year records from 2016–2025, compared with 20.0% under uniform review. When the outcome requires at least 1 km^2 of overlap, historical mean burned area captures 84.9% under the same budget.
 
 Having said that however, 158 centre parts experienced overlap from 2016–2025 despite having no recorded overlap through 2015. The recent frequency rule allocates no review slots to those parts. Reserving some review capacity for places without qualifying mapped history improves their expected coverage but also reduces capture of recurring overlap. Results also vary.
 
-3. Mapped connectivity and evacuation feasibility are different questions
+### 3. Mapped connectivity and evacuation feasibility are different questions
 
 Historical incident evidence demonstrates why a connected network alone is insufficient:
 
@@ -55,7 +55,7 @@ Historical incident evidence demonstrates why a connected network alone is insuf
 
 Observed detector data also provide narrower tests of passage. At the Deh Cho Bridge in the Northwest Territories, 3,643 southbound vehicle passages were recorded on August 17, 2023. A simple one-to-one upstream excess-traffic benchmark predicted 3,860, approximately 6% high, but its predicted peak was three hours late. Accuracy in volume therefore did not guarantee accurate timing. This study also examines directional counts at Jasper, Hay River traffic comparisons, Fort McMurray convoy records and the transfer of traffic adjustments between two California fires.
 
-4. Planning priorities depend on assumptions and goals
+### 4. Planning priorities depend on assumptions and goals
 
 In the three modeled road pilots, hypothetical road closures, direction assumptions, throughput, and demand affect the simulated fraction of vehicle demand reaching a destination.
 
@@ -63,7 +63,7 @@ The budget experiments compare continuity and throughput actions against no inte
 
 The results support comparison of planning assumptions; they do not however rank real infrastructure investments, estimate monetary returns or demonstrate the effectiveness of any proposed intervention.
 
-# Data sources
+## Data sources
 
 This study uses documented public sources, including:
 
@@ -73,7 +73,7 @@ This study uses documented public sources, including:
 - Canadian Wildfire Evacuation Data and archived provincial evacuation orders, alerts and road notices.
 - Published traffic counts, incident reviews and reception records, including Alberta and the Northwest Territories, and published California traffic-detector datasets for the cross-fire benchmark.
 
-# Research limitations
+## Research limitations
 
 Though I consider my intended research scope to be complete, it does not mean that the model has been fully validated against real evacation procedures and conditions.
 
