@@ -1,0 +1,12 @@
+{
+  "source_sha256": "a0fade8903caeab8e3fdd85d054a198e3e7d05943f42e1caf1c3d2e5b95a854c",
+  "notice_id": "drivebc.ca/DBC-30836",
+  "snapshots": 9,
+  "out_of_service_snapshots": 6,
+  "archive_snapshot_queries_local": {
+    "2021-06-30 18:00:00": "out_of_service_reported",
+    "2021-07-10 12:00:00": "out_of_service_reported",
+    "2021-07-12 14:18:00": "bulletin_cleared",
+    "2021-07-13 12:00:00": "no_active_notice_in_selected_bulletin"
+  }
+}

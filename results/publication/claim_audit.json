@@ -1,0 +1,548 @@
+{
+  "spatial": {
+    "centre_parts": 1030,
+    "centre_part_years": 55620,
+    "prescribed_flagged_records": 411,
+    "prescribed_flagged_records_by_year": {
+      "1972": 0,
+      "1973": 0,
+      "1974": 0,
+      "1975": 0,
+      "1976": 0,
+      "1977": 0,
+      "1978": 0,
+      "1979": 0,
+      "1980": 0,
+      "1981": 0,
+      "1982": 0,
+      "1983": 2,
+      "1984": 3,
+      "1985": 1,
+      "1986": 2,
+      "1987": 6,
+      "1988": 2,
+      "1989": 4,
+      "1990": 3,
+      "1991": 5,
+      "1992": 4,
+      "1993": 4,
+      "1994": 3,
+      "1995": 4,
+      "1996": 2,
+      "1997": 3,
+      "1998": 14,
+      "1999": 15,
+      "2000": 16,
+      "2001": 17,
+      "2002": 12,
+      "2003": 18,
+      "2004": 6,
+      "2005": 12,
+      "2006": 16,
+      "2007": 14,
+      "2008": 20,
+      "2009": 19,
+      "2010": 12,
+      "2011": 21,
+      "2012": 9,
+      "2013": 12,
+      "2014": 11,
+      "2015": 18,
+      "2016": 17,
+      "2017": 8,
+      "2018": 6,
+      "2019": 9,
+      "2020": 7,
+      "2021": 6,
+      "2022": 13,
+      "2023": 7,
+      "2024": 12,
+      "2025": 16
+    },
+    "total_source_records": 52610,
+    "all_records_thresholds": [
+      {
+        "minimum_area_km2": "0",
+        "ever_positive_parts": 523,
+        "parts_in_five_or_more_years": 161,
+        "qualifying_part_years": 2309,
+        "peak_parts": 167,
+        "peak_years": [
+          2024
+        ]
+      },
+      {
+        "minimum_area_km2": "1",
+        "ever_positive_parts": 174,
+        "parts_in_five_or_more_years": 20,
+        "qualifying_part_years": 388,
+        "peak_parts": 31,
+        "peak_years": [
+          2023
+        ]
+      },
+      {
+        "minimum_area_km2": "5",
+        "ever_positive_parts": 109,
+        "parts_in_five_or_more_years": 4,
+        "qualifying_part_years": 193,
+        "peak_parts": 26,
+        "peak_years": [
+          2023
+        ]
+      },
+      {
+        "minimum_area_km2": "10",
+        "ever_positive_parts": 83,
+        "parts_in_five_or_more_years": 2,
+        "qualifying_part_years": 130,
+        "peak_parts": 18,
+        "peak_years": [
+          2023
+        ]
+      }
+    ],
+    "exclude_flagged_thresholds": [
+      {
+        "minimum_area_km2": "0",
+        "ever_positive_parts": 523,
+        "parts_in_five_or_more_years": 161,
+        "qualifying_part_years": 2287,
+        "peak_parts": 167,
+        "peak_years": [
+          2024
+        ]
+      },
+      {
+        "minimum_area_km2": "1",
+        "ever_positive_parts": 173,
+        "parts_in_five_or_more_years": 19,
+        "qualifying_part_years": 380,
+        "peak_parts": 31,
+        "peak_years": [
+          2023
+        ]
+      },
+      {
+        "minimum_area_km2": "5",
+        "ever_positive_parts": 107,
+        "parts_in_five_or_more_years": 4,
+        "qualifying_part_years": 191,
+        "peak_parts": 26,
+        "peak_years": [
+          2023
+        ]
+      },
+      {
+        "minimum_area_km2": "10",
+        "ever_positive_parts": 82,
+        "parts_in_five_or_more_years": 2,
+        "qualifying_part_years": 129,
+        "peak_parts": 18,
+        "peak_years": [
+          2023
+        ]
+      }
+    ],
+    "radius_sensitivity": [
+      {
+        "radius_m": 5000,
+        "year": 1972,
+        "positive_parts": 3
+      },
+      {
+        "radius_m": 5000,
+        "year": 2024,
+        "positive_parts": 67
+      },
+      {
+        "radius_m": 5000,
+        "year": 2025,
+        "positive_parts": 68
+      },
+      {
+        "radius_m": 10000,
+        "year": 1972,
+        "positive_parts": 7
+      },
+      {
+        "radius_m": 10000,
+        "year": 2024,
+        "positive_parts": 167
+      },
+      {
+        "radius_m": 10000,
+        "year": 2025,
+        "positive_parts": 151
+      },
+      {
+        "radius_m": 20000,
+        "year": 1972,
+        "positive_parts": 36
+      },
+      {
+        "radius_m": 20000,
+        "year": 2024,
+        "positive_parts": 335
+      },
+      {
+        "radius_m": 20000,
+        "year": 2025,
+        "positive_parts": 316
+      }
+    ],
+    "radius_source_runs": {
+      "5000": {
+        "expected_years": [
+          1972,
+          2024,
+          2025
+        ],
+        "completed_years": [
+          {
+            "year": 1972,
+            "records": 334,
+            "source": "NBAC_1972_20260513.zip",
+            "anchors": 1030,
+            "local_clip_repairs": 0,
+            "collapsed_local_clips": 0
+          },
+          {
+            "year": 2024,
+            "records": 1970,
+            "source": "NBAC_2024_20260513.zip",
+            "anchors": 1030,
+            "local_clip_repairs": 0,
+            "collapsed_local_clips": 0
+          },
+          {
+            "year": 2025,
+            "records": 1955,
+            "source": "NBAC_2025_20260513.zip",
+            "anchors": 1030,
+            "local_clip_repairs": 0,
+            "collapsed_local_clips": 0
+          }
+        ],
+        "sha256": {
+          "NBAC_1972_20260513.zip": "0d91d9f5f85b15156de7c8486a67c20b84f8677e2a5dd2cf94fce9d295e128ed",
+          "NBAC_2024_20260513.zip": "0097707b0f05e60ca329d9feea129f67156d6071c36e101b832a44711845eda8",
+          "NBAC_2025_20260513.zip": "ff677465f5c9c9907e93433602f7cf3747949beebfce302a7e22689316323cbe",
+          "population_centre_anchors.csv": "20b8e6d1baeadaf6b2463faba01f8926b0651e3868a524e52df2ef02326d2966"
+        },
+        "radius_m": 5000
+      },
+      "10000": {
+        "expected_years": [
+          1972,
+          2024,
+          2025
+        ],
+        "completed_years": [
+          {
+            "year": 1972,
+            "records": 334,
+            "source": "NBAC_1972_20260513.zip",
+            "anchors": 1030,
+            "local_clip_repairs": 0,
+            "collapsed_local_clips": 0
+          },
+          {
+            "year": 2024,
+            "records": 1970,
+            "source": "NBAC_2024_20260513.zip",
+            "anchors": 1030,
+            "local_clip_repairs": 0,
+            "collapsed_local_clips": 0
+          },
+          {
+            "year": 2025,
+            "records": 1955,
+            "source": "NBAC_2025_20260513.zip",
+            "anchors": 1030,
+            "local_clip_repairs": 0,
+            "collapsed_local_clips": 0
+          }
+        ],
+        "sha256": {
+          "NBAC_1972_20260513.zip": "0d91d9f5f85b15156de7c8486a67c20b84f8677e2a5dd2cf94fce9d295e128ed",
+          "NBAC_2024_20260513.zip": "0097707b0f05e60ca329d9feea129f67156d6071c36e101b832a44711845eda8",
+          "NBAC_2025_20260513.zip": "ff677465f5c9c9907e93433602f7cf3747949beebfce302a7e22689316323cbe",
+          "population_centre_anchors.csv": "20b8e6d1baeadaf6b2463faba01f8926b0651e3868a524e52df2ef02326d2966"
+        }
+      },
+      "20000": {
+        "expected_years": [
+          1972,
+          2024,
+          2025
+        ],
+        "completed_years": [
+          {
+            "year": 1972,
+            "records": 334,
+            "source": "NBAC_1972_20260513.zip",
+            "anchors": 1030,
+            "local_clip_repairs": 0,
+            "collapsed_local_clips": 0
+          },
+          {
+            "year": 2024,
+            "records": 1970,
+            "source": "NBAC_2024_20260513.zip",
+            "anchors": 1030,
+            "local_clip_repairs": 0,
+            "collapsed_local_clips": 0
+          },
+          {
+            "year": 2025,
+            "records": 1955,
+            "source": "NBAC_2025_20260513.zip",
+            "anchors": 1030,
+            "local_clip_repairs": 0,
+            "collapsed_local_clips": 0
+          }
+        ],
+        "sha256": {
+          "NBAC_1972_20260513.zip": "0d91d9f5f85b15156de7c8486a67c20b84f8677e2a5dd2cf94fce9d295e128ed",
+          "NBAC_2024_20260513.zip": "0097707b0f05e60ca329d9feea129f67156d6071c36e101b832a44711845eda8",
+          "NBAC_2025_20260513.zip": "ff677465f5c9c9907e93433602f7cf3747949beebfce302a7e22689316323cbe",
+          "population_centre_anchors.csv": "20b8e6d1baeadaf6b2463faba01f8926b0651e3868a524e52df2ef02326d2966"
+        },
+        "radius_m": 20000
+      }
+    }
+  },
+  "scenario": {
+    "equal_weight_portfolios_reconciled": 40,
+    "scenario_cells": 216,
+    "objective_sensitivity": [
+      {
+        "arrival_horizon_hours": 4,
+        "weight_profile": "equal",
+        "weights_ratio_ab_bc_nt": [
+          1,
+          1,
+          1
+        ],
+        "maximin": {
+          "choices": {
+            "ab": "combined",
+            "bc": "baseline",
+            "nt": "baseline"
+          },
+          "worst_setting_mean": 0.08935000953333333,
+          "max_regret": 0.006078900866666666
+        },
+        "minimax_regret": {
+          "choices": {
+            "ab": "combined",
+            "bc": "baseline",
+            "nt": "baseline"
+          },
+          "worst_setting_mean": 0.08935000953333333,
+          "max_regret": 0.006078900866666666
+        }
+      },
+      {
+        "arrival_horizon_hours": 4,
+        "weight_profile": "ab_double",
+        "weights_ratio_ab_bc_nt": [
+          2,
+          1,
+          1
+        ],
+        "maximin": {
+          "choices": {
+            "ab": "combined",
+            "bc": "baseline",
+            "nt": "baseline"
+          },
+          "worst_setting_mean": 0.1265737785,
+          "max_regret": 0.00455917565
+        },
+        "minimax_regret": {
+          "choices": {
+            "ab": "combined",
+            "bc": "baseline",
+            "nt": "baseline"
+          },
+          "worst_setting_mean": 0.1265737785,
+          "max_regret": 0.00455917565
+        }
+      },
+      {
+        "arrival_horizon_hours": 4,
+        "weight_profile": "bc_double",
+        "weights_ratio_ab_bc_nt": [
+          1,
+          2,
+          1
+        ],
+        "maximin": {
+          "choices": {
+            "ab": "combined",
+            "bc": "baseline",
+            "nt": "baseline"
+          },
+          "worst_setting_mean": 0.07446374295,
+          "max_regret": 0.0091183513
+        },
+        "minimax_regret": {
+          "choices": {
+            "ab": "combined",
+            "bc": "baseline",
+            "nt": "baseline"
+          },
+          "worst_setting_mean": 0.07446374295,
+          "max_regret": 0.0091183513
+        }
+      },
+      {
+        "arrival_horizon_hours": 4,
+        "weight_profile": "nt_double",
+        "weights_ratio_ab_bc_nt": [
+          1,
+          1,
+          2
+        ],
+        "maximin": {
+          "choices": {
+            "ab": "combined",
+            "bc": "baseline",
+            "nt": "baseline"
+          },
+          "worst_setting_mean": 0.06701250715,
+          "max_regret": 0.00455917565
+        },
+        "minimax_regret": {
+          "choices": {
+            "ab": "combined",
+            "bc": "baseline",
+            "nt": "baseline"
+          },
+          "worst_setting_mean": 0.06701250715,
+          "max_regret": 0.00455917565
+        }
+      },
+      {
+        "arrival_horizon_hours": 8,
+        "weight_profile": "equal",
+        "weights_ratio_ab_bc_nt": [
+          1,
+          1,
+          1
+        ],
+        "maximin": {
+          "choices": {
+            "ab": "continuity",
+            "bc": "throughput",
+            "nt": "baseline"
+          },
+          "worst_setting_mean": 0.4310732648,
+          "max_regret": 0.0079935227
+        },
+        "minimax_regret": {
+          "choices": {
+            "ab": "continuity",
+            "bc": "baseline",
+            "nt": "throughput"
+          },
+          "worst_setting_mean": 0.4262446168,
+          "max_regret": 0.0049649236
+        }
+      },
+      {
+        "arrival_horizon_hours": 8,
+        "weight_profile": "ab_double",
+        "weights_ratio_ab_bc_nt": [
+          2,
+          1,
+          1
+        ],
+        "maximin": {
+          "choices": {
+            "ab": "continuity",
+            "bc": "throughput",
+            "nt": "baseline"
+          },
+          "worst_setting_mean": 0.3870665736,
+          "max_regret": 0.005995142025
+        },
+        "minimax_regret": {
+          "choices": {
+            "ab": "continuity",
+            "bc": "baseline",
+            "nt": "throughput"
+          },
+          "worst_setting_mean": 0.3834450876,
+          "max_regret": 0.0037236927
+        }
+      },
+      {
+        "arrival_horizon_hours": 8,
+        "weight_profile": "bc_double",
+        "weights_ratio_ab_bc_nt": [
+          1,
+          2,
+          1
+        ],
+        "maximin": {
+          "choices": {
+            "ab": "continuity",
+            "bc": "throughput",
+            "nt": "baseline"
+          },
+          "worst_setting_mean": 0.553007851625,
+          "max_regret": 0.005995142025
+        },
+        "minimax_regret": {
+          "choices": {
+            "ab": "continuity",
+            "bc": "throughput",
+            "nt": "baseline"
+          },
+          "worst_setting_mean": 0.553007851625,
+          "max_regret": 0.005995142025
+        }
+      },
+      {
+        "arrival_horizon_hours": 8,
+        "weight_profile": "nt_double",
+        "weights_ratio_ab_bc_nt": [
+          1,
+          1,
+          2
+        ],
+        "maximin": {
+          "choices": {
+            "ab": "baseline",
+            "bc": "throughput",
+            "nt": "continuity"
+          },
+          "worst_setting_mean": 0.358193188675,
+          "max_regret": 0.01199028405
+        },
+        "minimax_regret": {
+          "choices": {
+            "ab": "baseline",
+            "bc": "baseline",
+            "nt": "combined"
+          },
+          "worst_setting_mean": 0.357988933625,
+          "max_regret": 0.0037236927
+        }
+      }
+    ]
+  },
+  "transport": {
+    "station_hours_compared": 144,
+    "station_hours_equal": 142,
+    "station_days_equal": 6,
+    "hwy2_peak_left": 517,
+    "hwy2_peak_total": 584,
+    "hwy2_peak_hour_as_published": 18,
+    "jasper_alert_rows": 6,
+    "capacity_estimated": false
+  }
+}

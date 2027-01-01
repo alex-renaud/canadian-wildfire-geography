@@ -1,0 +1,10 @@
+id,status,road_name,start_datetime,end_datetime,time_zone,road_direction,archive_record,notice_state,high_water_mentioned
+drivebc.ca/DBC-30836,ACTIVE,Lytton Ferry,2021-06-24 06:30:32,2021-06-25 12:24:32,America/Vancouver,BOTH,110815,out_of_service_reported,True
+drivebc.ca/DBC-30836,ACTIVE,Lytton Ferry,2021-06-25 12:24:32,2021-06-28 11:50:32,America/Vancouver,BOTH,142478,out_of_service_reported,True
+drivebc.ca/DBC-30836,ACTIVE,Lytton Ferry,2021-06-28 11:50:32,2021-06-28 11:52:32,America/Vancouver,BOTH,114777,out_of_service_reported,True
+drivebc.ca/DBC-30836,ACTIVE,Lytton Ferry,2021-06-28 11:52:32,2021-07-05 12:08:32,America/Vancouver,BOTH,112764,out_of_service_reported,True
+drivebc.ca/DBC-30836,ACTIVE,Lytton Ferry,2021-07-05 12:08:32,2021-07-12 13:14:32,America/Vancouver,BOTH,108570,out_of_service_reported,True
+drivebc.ca/DBC-30836,ACTIVE,Lytton Ferry,2021-07-12 13:14:32,2021-07-12 14:16:30,America/Vancouver,BOTH,143804,out_of_service_reported,True
+drivebc.ca/DBC-30836,ACTIVE,Lytton Ferry,2021-07-12 14:16:30,2021-07-12 14:20:31,America/Vancouver,BOTH,135050,bulletin_cleared,False
+drivebc.ca/DBC-30836,ACTIVE,Lytton Ferry,2021-07-12 14:20:31,2021-07-12 14:36:28,America/Vancouver,BOTH,52101,bulletin_cleared,False
+drivebc.ca/DBC-30836,ARCHIVED,Lytton Ferry,2021-07-12 14:36:28,,America/Vancouver,BOTH,14395,bulletin_cleared,False
