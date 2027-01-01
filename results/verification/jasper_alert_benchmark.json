@@ -1,0 +1,22 @@
+{
+  "jasper_alerts": 6,
+  "westward_public_guidance_alerts": 5,
+  "eastward_conditional_escort_alerts": 2,
+  "alert_cancelled_order_active": 1,
+  "static_corridor_km": 103.63149,
+  "historical_eligibility": "west-directed public guidance, east conditional escorted only when specified",
+  "published_comparator": {
+    "source": "Borody, Kinateder, B\u00e9nichou and Wong (2026), https://doi.org/10.1016/j.trip.2026.101861",
+    "published_peak_flow_estimate_vehicles_per_hour": 800,
+    "published_community_evacuation_time_estimate_hours": 8,
+    "use": "external context only; not location- or definition-matched to the modeled Jasper-Hinton case",
+    "raw_series_available_for_this_validation": false
+  },
+  "does_not_validate": [
+    "actual trips",
+    "unrestricted eastbound access",
+    "segment-level flow",
+    "directional saturation capacity",
+    "destination arrivals"
+  ]
+}

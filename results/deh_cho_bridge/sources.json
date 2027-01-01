@@ -1,0 +1,38 @@
+[
+  {
+    "file": "dcb-2023-07.xlsx",
+    "url": "https://opendata.gov.nt.ca/dataset/3559f086-896d-44f6-8dec-339e7a8e4c6d/resource/7b0d99d0-f9b3-4b24-ad54-ab54f8baede8/download/dcb-2023-07.xlsx",
+    "sha256": "921989b8c2cfc750129beb4d08128f22b212c9bf776ed03c1c1fc26eef49f975",
+    "licence": "Open Government Licence - Northwest Territories"
+  },
+  {
+    "file": "dcb-2023-08.xlsx",
+    "url": "https://opendata.gov.nt.ca/dataset/3559f086-896d-44f6-8dec-339e7a8e4c6d/resource/a576a327-a863-4f90-aafe-9a9649b656ea/download/dcb-2023-08.xlsx",
+    "sha256": "34c22f9496181c0bd90b4ccb01d3b5124b6b453f9c512200ab8b0528d7c99db4",
+    "licence": "Open Government Licence - Northwest Territories"
+  },
+  {
+    "file": "2023-raw-data.xlsx",
+    "url": "https://opendata.gov.nt.ca/dataset/d2fdd248-4555-41bb-a7e6-035beea3b678/resource/9b7efece-d6e5-4153-a9b5-9ef36ef79811/download/2023-raw-data.xlsx",
+    "sha256": "15c35e85a8a5f98497e34fb752af98a43f0c1a6e483bba248c21d09f5d896db6",
+    "licence": "Open Government Licence - Northwest Territories"
+  },
+  {
+    "file": "dcb-data-dictionary.docx",
+    "url": "https://opendata.gov.nt.ca/dataset/3559f086-896d-44f6-8dec-339e7a8e4c6d/resource/27ae6d67-69b0-457f-bfc6-d341fdd3298a/download/dcb-data-dictionary.docx",
+    "sha256": "ea9fc8866f098e81b4bf640e5af32e17592d3a032964b98e2f0784916b14a52f",
+    "licence": "Open Government Licence - Northwest Territories"
+  },
+  {
+    "file": "yyyy-raw-data-layout.docx",
+    "url": "https://opendata.gov.nt.ca/dataset/d2fdd248-4555-41bb-a7e6-035beea3b678/resource/d7c861f9-859a-4485-96e9-57885f5dbf61/download/yyyy-raw-data-layout.docx",
+    "sha256": "8d33cf64e8b7fa1c5b451348ded4bbe7a9e787697f14388ddbee065f30d781ef",
+    "licence": "Open Government Licence - Northwest Territories"
+  },
+  {
+    "file": "3-34.xlsx",
+    "url": "https://opendata.gov.nt.ca/dataset/9442a53b-0302-4d39-bd28-b6b25da7693e/resource/225d93d1-4729-4d89-90d3-22dfa5d2118f/download/3-34.xlsx",
+    "sha256": "d2c46ee0004927da862e04700af87d953d7b2de295d7b522face85167e59a9ee",
+    "licence": "Open Government Licence - Northwest Territories"
+  }
+]

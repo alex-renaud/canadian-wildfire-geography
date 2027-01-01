@@ -1,0 +1,53 @@
+{
+  "scope": "static corridor graph, Jasper anchor to Route 5/16 junction, not a historical route replay",
+  "source_hashes": {
+    "ab": "0dfd3afc922f12b870a231bddd359d3430a5b66e04e283131c614f0b38aacf9a",
+    "bc": "9ae6fb8069a46c4a745571871bf068bdd9d978da745001fd0f8462bfb3b82842"
+  },
+  "road_bbox_lonlat": [
+    -119.8,
+    52.6,
+    -117.95,
+    53.38
+  ],
+  "max_seam_gap_m": 0.001,
+  "exact_endpoint_pairs": 0,
+  "verified_seam_matches": 1,
+  "verified_seam_gap_m": 7e-09,
+  "raw_seam_endpoints": {
+    "ab": [
+      -118.4508954,
+      52.8818693
+    ],
+    "bc": [
+      -118.45089539999998,
+      52.88186930000006
+    ]
+  },
+  "alberta_highway16_segments": 68,
+  "bc_highway16_segments": 78,
+  "alberta_screened_road_segments": 819,
+  "bc_screened_road_segments": 524,
+  "bc_segments_with_unknown_direction": 78,
+  "jasper_anchor_to_network_m": 47.08,
+  "destination_junction_nodes": 5,
+  "independent_solver": "NetworkX MultiDiGraph",
+  "cases": {
+    "numbered_16_only_after_seam_unknown_allowed": {
+      "reachable_junction_nodes": 0,
+      "shortest_km": null
+    },
+    "exact_endpoints_unknown_allowed": {
+      "reachable_junction_nodes": 0,
+      "shortest_km": null
+    },
+    "verified_seam_unknown_allowed": {
+      "reachable_junction_nodes": 5,
+      "shortest_km": 103.63149
+    },
+    "verified_seam_known_directions_only": {
+      "reachable_junction_nodes": 0,
+      "shortest_km": null
+    }
+  }
+}
