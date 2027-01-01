@@ -1,4 +1,4 @@
-# Canadian Wildfire Geography 
+# Canadian Wildfire Geography
 Historical wildfire exposure, population centres, and evacuation networks in Canada, 1972-2025
 
 ## Overview
@@ -37,13 +37,13 @@ The national exposure panel contains 55,620 centre-part/year records. A positive
 | Positive centre-part/year records | 2,309 |
 | Centre parts with at least 1 km² of mapped overlap within the buffer in at least one year | 174 |
 
-Under the definition of any-overlap, 2024 had the highest annual count, with 167 centre parts. At a minimum overlap of 1 km^2, 2023 becomes the highest count, with 31 parts. Excluding records marked as prescribed burns leaves the 523 and 161 headline counts unchanged, but reduces positive part-years from 2,309 to 2,287.
+Under the definition of any-overlap, 2024 had the highest annual count, with 167 centre parts. At a minimum overlap of 1 km², 2023 becomes the highest count, with 31 parts. Excluding records marked as prescribed burns leaves the 523 and 161 headline counts unchanged, but reduces positive part-years from 2,309 to 2,287.
 
 ### 2. Historical exposure is useful for screening, but has blind spots
 
-At a fixed budget of 206 reviews (20% of the national panel), ranking centre parts by their preceding ten years of burn frequency captures roughly 56.0% of positive centre-part/year records from 2016–2025, compared with 20.0% under uniform review. When the outcome requires at least 1 km^2 of overlap, historical mean burned area captures 84.9% under the same budget.
+At a fixed budget of 206 reviews (20% of the national panel), ranking centre parts by their preceding ten years of burn frequency captures roughly 56.0% of positive centre-part/year records from 2016–2025, compared with 20.0% under uniform review. When the outcome requires at least 1 km² of overlap, historical mean burned area captures 84.9% under the same budget.
 
-Having said that however, 158 centre parts experienced overlap from 2016–2025 despite having no recorded overlap through 2015. The recent frequency rule allocates no review slots to those parts. Reserving some review capacity for places without qualifying mapped history improves their expected coverage but also reduces capture of recurring overlap. Results also vary.
+However, 158 centre parts experienced overlap from 2016–2025 despite having no recorded overlap through 2015. The recent frequency rule allocates no review slots to those parts. Reserving some review capacity for places without qualifying mapped history improves their expected coverage but also reduces capture of recurring overlap.
 
 ### 3. Mapped connectivity and evacuation feasibility are different questions
 
@@ -61,7 +61,7 @@ In the three modeled road pilots, hypothetical road closures, direction assumpti
 
 The budget experiments compare continuity and throughput actions against no intervention using exact enumeration and allocation. Preferred actions change with the decision objective and the weight assigned to different cases. The sensitivity analysis also explores dependence between road closures rather than assuming all closures are independent.
 
-The results support comparison of planning assumptions; they do not however rank real infrastructure investments, estimate monetary returns or demonstrate the effectiveness of any proposed intervention.
+The results support comparisons of planning assumptions; they do not rank real infrastructure investments, estimate monetary returns or demonstrate the effectiveness of any proposed intervention.
 
 ## Data sources
 
@@ -75,10 +75,14 @@ This study uses documented public sources, including:
 
 ## Research limitations
 
-Though I consider my intended research scope to be complete, it does not mean that the model has been fully validated against real evacation procedures and conditions.
+The intended research scope is complete, but the model has not been fully validated against real evacuation procedures and conditions.
 
 - Geographic scope: 2021 census geography is a consistent reference framework, not a reconstruction of past population distributions or all Canadian communities. Historical source coverage and mapping practices vary.
 - Exposure and orders: Buffer intersections and nearby archived orders do not identify exposed people, actual evacuation participation or individual risk; neighbouring areas may share the same mapped fire or order.
 - Network assumptions: Graph connectivity, permitted direction, ferry operation and real-world accessibility are not interchangeable. The three pilots are not a national operational routing model.
 - Evacuation calibration: Traffic counts measure detector passage, not necessarily evacuees or sustained capacity. The study still needs matched queue, lane/control and detector observations to validate sustained discharge, and cohort-linked physical arrival counts at a named receiving site to validate destination-arrival timing.
 - Research status: The results are retrospective or hypothetical, not causal estimates, operational recommendations, guarantees of safety or evidence of agency endorsement. The study is independent and is not presented as peer-reviewed research.
+
+## Licence and data attribution
+
+The original source code and associated software documentation are available under the [MIT licence](LICENSE), to the extent that the rights are held by the contributor. Third-party datasets, extracts, research materials and derived data that remain subject to provider terms are not relicensed under the MIT licence. See [data-sources.md](data-sources.md) for the available source information and attribution.
