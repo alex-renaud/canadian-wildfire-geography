@@ -1,5 +1,5 @@
-# Canadian wildfire geography
-*Historical wildfire exposure, population centres, and evacuation networks in Canada, 1972-2025*
+# Canadian Wildfire Geography 
+Historical wildfire exposure, population centres, and evacuation networks in Canada, 1972-2025
 
 ## Overview
 This study examines spatial relationships between mapped burned areas, settlements, and transportation infrastructure across Canada. The central question is where fire has repeatedly reached the vicinity of population centres and what limitations and constraints must be considered when evaluating evacuation options.
