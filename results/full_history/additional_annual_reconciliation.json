@@ -1,0 +1,53 @@
+{
+  "matched_rows": 3090,
+  "max_area_difference_km2": 0.0,
+  "intersection_count_disagreements": 0,
+  "tolerance_km2": 0.001,
+  "years": [
+    1972,
+    2000,
+    2025
+  ],
+  "annual_manifest": {
+    "expected_years": [
+      1972,
+      2000,
+      2025
+    ],
+    "completed_years": [
+      {
+        "year": 1972,
+        "records": 334,
+        "source": "NBAC_1972_20260513.zip",
+        "anchors": 1030,
+        "local_clip_repairs": 0,
+        "collapsed_local_clips": 0,
+        "whole_polygon_repairs": 1
+      },
+      {
+        "year": 2000,
+        "records": 821,
+        "source": "NBAC_2000_20260513.zip",
+        "anchors": 1030,
+        "local_clip_repairs": 0,
+        "collapsed_local_clips": 0,
+        "whole_polygon_repairs": 2
+      },
+      {
+        "year": 2025,
+        "records": 1955,
+        "source": "NBAC_2025_20260513.zip",
+        "anchors": 1030,
+        "local_clip_repairs": 0,
+        "collapsed_local_clips": 0,
+        "whole_polygon_repairs": 1
+      }
+    ],
+    "sha256": {
+      "NBAC_1972_20260513.zip": "0d91d9f5f85b15156de7c8486a67c20b84f8677e2a5dd2cf94fce9d295e128ed",
+      "NBAC_2000_20260513.zip": "40149e95d4c18c8335177b8be4f34c816f56d99f91aadcac45fa538c7074bcd2",
+      "NBAC_2025_20260513.zip": "ff677465f5c9c9907e93433602f7cf3747949beebfce302a7e22689316323cbe",
+      "population_centre_anchors.csv": "20b8e6d1baeadaf6b2463faba01f8926b0651e3868a524e52df2ef02326d2966"
+    }
+  }
+}

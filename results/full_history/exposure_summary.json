@@ -1,0 +1,13 @@
+{
+  "anchor_parts": 1030,
+  "years": 54,
+  "anchor_years": 55620,
+  "parts_with_mapped_burn_in_any_year": 523,
+  "parts_with_mapped_burn_in_five_or_more_years": 161,
+  "median_positive_parts_per_year": 25.0,
+  "peak_positive_parts": 167,
+  "peak_years": [
+    2024
+  ],
+  "positive_anchor_years": 2309
+}
