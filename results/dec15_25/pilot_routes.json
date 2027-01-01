@@ -1,0 +1,101 @@
+{
+  "ab": {
+    "origin": "Jasper",
+    "destination": "Hinton",
+    "bbox": [
+      -119.18211901599395,
+      52.23348895444955,
+      -116.47546469793008,
+      54.05502839428056
+    ],
+    "selected_roads": 4560,
+    "known_direction_roads": 3889,
+    "origin_offset_km": 0.046958917699863004,
+    "destination_offset_km": 0.043100308034486425,
+    "unknown_direction_edges_in_baseline": 7,
+    "known_only_route_km": null,
+    "baseline_route_km": 77.7865548611921,
+    "zone_radius_km": 2.0,
+    "roads_flagged_by_zone": [
+      7,
+      1,
+      6
+    ],
+    "route_km_by_mask": {
+      "0": 77.7865548611921,
+      "1": null,
+      "2": null,
+      "3": null,
+      "4": null,
+      "5": null,
+      "6": null,
+      "7": null
+    }
+  },
+  "bc": {
+    "origin": "Lillooet",
+    "destination": "Kamloops",
+    "bbox": [
+      -123.02914689030969,
+      50.03363761737262,
+      -119.23618458126622,
+      51.35009260040942
+    ],
+    "selected_roads": 19297,
+    "known_direction_roads": 0,
+    "origin_offset_km": 0.08901096008569856,
+    "destination_offset_km": 0.20291898894907737,
+    "unknown_direction_edges_in_baseline": 250,
+    "known_only_route_km": null,
+    "baseline_route_km": 174.30298950832966,
+    "zone_radius_km": 2.0,
+    "roads_flagged_by_zone": [
+      1,
+      22,
+      22
+    ],
+    "route_km_by_mask": {
+      "0": 174.30298950832966,
+      "1": 199.78913457141846,
+      "2": 233.19410595669052,
+      "3": 233.19410595669052,
+      "4": 215.82916812673142,
+      "5": 241.31531318982024,
+      "6": 244.50052348940028,
+      "7": 244.50052348940028
+    }
+  },
+  "nt": {
+    "origin": "Fort Smith",
+    "destination": "Hay River",
+    "bbox": [
+      -116.88635336122294,
+      59.35519954203021,
+      -110.79569639778471,
+      61.461395728990844
+    ],
+    "selected_roads": 1580,
+    "known_direction_roads": 0,
+    "origin_offset_km": 0.05743639368332337,
+    "destination_offset_km": 0.09500025217068832,
+    "unknown_direction_edges_in_baseline": 192,
+    "known_only_route_km": null,
+    "baseline_route_km": 270.83489751366324,
+    "zone_radius_km": 2.0,
+    "roads_flagged_by_zone": [
+      1,
+      1,
+      1
+    ],
+    "route_km_by_mask": {
+      "0": 270.83489751366324,
+      "1": null,
+      "2": null,
+      "3": null,
+      "4": null,
+      "5": null,
+      "6": null,
+      "7": null
+    }
+  }
+}
