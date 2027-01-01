@@ -1,0 +1,3147 @@
+{
+  "quadrature_orders": [
+    24,
+    48
+  ],
+  "max_absolute_refinement_difference": 2.2593306e-05,
+  "scenarios": 216,
+  "budget_units": 3,
+  "horizons": {
+    "4": {
+      "minimax_regret": {
+        "choices": {
+          "ab": "combined",
+          "bc": "baseline",
+          "nt": "baseline"
+        },
+        "cost": 3,
+        "worst_setting_mean": 0.0893500095455395,
+        "lowest_case_share": 0.0,
+        "max_regret": 0.006078900862918291,
+        "is_previous_portfolio": true,
+        "settings": [
+          {
+            "stress": "moderate",
+            "shared_weight": 0.0,
+            "mean_arrival_share": 0.48782956316028697,
+            "regret": 0.0012584635978256098
+          },
+          {
+            "stress": "moderate",
+            "shared_weight": 0.5,
+            "mean_arrival_share": 0.5246517437233799,
+            "regret": 0.001190533831762819
+          },
+          {
+            "stress": "moderate",
+            "shared_weight": 1.0,
+            "mean_arrival_share": 0.5614739242864726,
+            "regret": 0.001620501440966926
+          },
+          {
+            "stress": "sensitivity",
+            "shared_weight": 0.0,
+            "mean_arrival_share": 0.0893500095455395,
+            "regret": 0.0
+          },
+          {
+            "stress": "sensitivity",
+            "shared_weight": 0.5,
+            "mean_arrival_share": 0.14578885897047764,
+            "regret": 0.0
+          },
+          {
+            "stress": "sensitivity",
+            "shared_weight": 1.0,
+            "mean_arrival_share": 0.20222770839541582,
+            "regret": 0.003991919394007115
+          },
+          {
+            "stress": "severe",
+            "shared_weight": 0.0,
+            "mean_arrival_share": 0.15231119883285352,
+            "regret": 0.0
+          },
+          {
+            "stress": "severe",
+            "shared_weight": 0.5,
+            "mean_arrival_share": 0.21227517152381536,
+            "regret": 0.0
+          },
+          {
+            "stress": "severe",
+            "shared_weight": 1.0,
+            "mean_arrival_share": 0.2722391442147772,
+            "regret": 0.006078900862918291
+          }
+        ]
+      },
+      "maximin": {
+        "choices": {
+          "ab": "combined",
+          "bc": "baseline",
+          "nt": "baseline"
+        },
+        "cost": 3,
+        "worst_setting_mean": 0.0893500095455395,
+        "lowest_case_share": 0.0,
+        "max_regret": 0.006078900862918291,
+        "is_previous_portfolio": true,
+        "settings": [
+          {
+            "stress": "moderate",
+            "shared_weight": 0.0,
+            "mean_arrival_share": 0.48782956316028697,
+            "regret": 0.0012584635978256098
+          },
+          {
+            "stress": "moderate",
+            "shared_weight": 0.5,
+            "mean_arrival_share": 0.5246517437233799,
+            "regret": 0.001190533831762819
+          },
+          {
+            "stress": "moderate",
+            "shared_weight": 1.0,
+            "mean_arrival_share": 0.5614739242864726,
+            "regret": 0.001620501440966926
+          },
+          {
+            "stress": "sensitivity",
+            "shared_weight": 0.0,
+            "mean_arrival_share": 0.0893500095455395,
+            "regret": 0.0
+          },
+          {
+            "stress": "sensitivity",
+            "shared_weight": 0.5,
+            "mean_arrival_share": 0.14578885897047764,
+            "regret": 0.0
+          },
+          {
+            "stress": "sensitivity",
+            "shared_weight": 1.0,
+            "mean_arrival_share": 0.20222770839541582,
+            "regret": 0.003991919394007115
+          },
+          {
+            "stress": "severe",
+            "shared_weight": 0.0,
+            "mean_arrival_share": 0.15231119883285352,
+            "regret": 0.0
+          },
+          {
+            "stress": "severe",
+            "shared_weight": 0.5,
+            "mean_arrival_share": 0.21227517152381536,
+            "regret": 0.0
+          },
+          {
+            "stress": "severe",
+            "shared_weight": 1.0,
+            "mean_arrival_share": 0.2722391442147772,
+            "regret": 0.006078900862918291
+          }
+        ]
+      },
+      "prior_design": {
+        "choices": {
+          "ab": "combined",
+          "bc": "baseline",
+          "nt": "baseline"
+        },
+        "cost": 3,
+        "worst_setting_mean": 0.0893500095455395,
+        "lowest_case_share": 0.0,
+        "max_regret": 0.006078900862918291,
+        "is_previous_portfolio": true,
+        "settings": [
+          {
+            "stress": "moderate",
+            "shared_weight": 0.0,
+            "mean_arrival_share": 0.48782956316028697,
+            "regret": 0.0012584635978256098
+          },
+          {
+            "stress": "moderate",
+            "shared_weight": 0.5,
+            "mean_arrival_share": 0.5246517437233799,
+            "regret": 0.001190533831762819
+          },
+          {
+            "stress": "moderate",
+            "shared_weight": 1.0,
+            "mean_arrival_share": 0.5614739242864726,
+            "regret": 0.001620501440966926
+          },
+          {
+            "stress": "sensitivity",
+            "shared_weight": 0.0,
+            "mean_arrival_share": 0.0893500095455395,
+            "regret": 0.0
+          },
+          {
+            "stress": "sensitivity",
+            "shared_weight": 0.5,
+            "mean_arrival_share": 0.14578885897047764,
+            "regret": 0.0
+          },
+          {
+            "stress": "sensitivity",
+            "shared_weight": 1.0,
+            "mean_arrival_share": 0.20222770839541582,
+            "regret": 0.003991919394007115
+          },
+          {
+            "stress": "severe",
+            "shared_weight": 0.0,
+            "mean_arrival_share": 0.15231119883285352,
+            "regret": 0.0
+          },
+          {
+            "stress": "severe",
+            "shared_weight": 0.5,
+            "mean_arrival_share": 0.21227517152381536,
+            "regret": 0.0
+          },
+          {
+            "stress": "severe",
+            "shared_weight": 1.0,
+            "mean_arrival_share": 0.2722391442147772,
+            "regret": 0.006078900862918291
+          }
+        ]
+      },
+      "all_feasible_portfolios": [
+        {
+          "choices": {
+            "ab": "combined",
+            "bc": "baseline",
+            "nt": "baseline"
+          },
+          "cost": 3,
+          "worst_setting_mean": 0.0893500095455395,
+          "lowest_case_share": 0.0,
+          "max_regret": 0.006078900862918291,
+          "is_previous_portfolio": true,
+          "settings": [
+            {
+              "stress": "moderate",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.48782956316028697,
+              "regret": 0.0012584635978256098
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.5246517437233799,
+              "regret": 0.001190533831762819
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.5614739242864726,
+              "regret": 0.001620501440966926
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.0893500095455395,
+              "regret": 0.0
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.14578885897047764,
+              "regret": 0.0
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.20222770839541582,
+              "regret": 0.003991919394007115
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.15231119883285352,
+              "regret": 0.0
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.21227517152381536,
+              "regret": 0.0
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.2722391442147772,
+              "regret": 0.006078900862918291
+            }
+          ]
+        },
+        {
+          "choices": {
+            "ab": "continuity",
+            "bc": "throughput",
+            "nt": "baseline"
+          },
+          "cost": 3,
+          "worst_setting_mean": 0.08366782855138877,
+          "lowest_case_share": 0.0,
+          "max_regret": 0.01628108428854555,
+          "is_previous_portfolio": false,
+          "settings": [
+            {
+              "stress": "moderate",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.4890880267581126,
+              "regret": 0.0
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.5258422775551427,
+              "regret": 0.0
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.5625965283521727,
+              "regret": 0.0004978973752668425
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.08366782855138877,
+              "regret": 0.005682180994150729
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.1368031860261331,
+              "regret": 0.008985672944344547
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.18993854350087738,
+              "regret": 0.01628108428854555
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.1511253203740899,
+              "regret": 0.0011858784587636118
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.21062129692249595,
+              "regret": 0.0016538746013194106
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.2701172734709019,
+              "regret": 0.008200771606793555
+            }
+          ]
+        },
+        {
+          "choices": {
+            "ab": "throughput",
+            "bc": "continuity",
+            "nt": "baseline"
+          },
+          "cost": 3,
+          "worst_setting_mean": 0.07134680178862479,
+          "lowest_case_share": 0.0,
+          "max_regret": 0.018003207756914705,
+          "is_previous_portfolio": false,
+          "settings": [
+            {
+              "stress": "moderate",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.4816091532520696,
+              "regret": 0.007478873506042982
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.5217511452888177,
+              "regret": 0.004091132266324959
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.5618931373255659,
+              "regret": 0.0012012884018736125
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.07134680178862479,
+              "regret": 0.018003207756914705
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.1367872550920203,
+              "regret": 0.009001603878457332
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.20222770839541582,
+              "regret": 0.003991919394007115
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.1346972766075071,
+              "regret": 0.017613922225346412
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.20346821041114216,
+              "regret": 0.008806961112673206
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.2722391442147772,
+              "regret": 0.006078900862918291
+            }
+          ]
+        },
+        {
+          "choices": {
+            "ab": "continuity",
+            "bc": "baseline",
+            "nt": "baseline"
+          },
+          "cost": 2,
+          "worst_setting_mean": 0.08206503838062977,
+          "lowest_case_share": 0.0,
+          "max_regret": 0.020273003682552693,
+          "is_previous_portfolio": false,
+          "settings": [
+            {
+              "stress": "moderate",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.48782956316028697,
+              "regret": 0.0012584635978256098
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.5246517437233799,
+              "regret": 0.001190533831762819
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.5614739242864726,
+              "regret": 0.001620501440966926
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.08206503838062977,
+              "regret": 0.007284971164909726
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.13400583124375,
+              "regret": 0.011783027726727624
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.18594662410687024,
+              "regret": 0.020273003682552693
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.14772327715743283,
+              "regret": 0.004587921675420686
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.20588082488270823,
+              "regret": 0.006394346641107135
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.26403837260798363,
+              "regret": 0.014279672469711846
+            }
+          ]
+        },
+        {
+          "choices": {
+            "ab": "continuity",
+            "bc": "baseline",
+            "nt": "throughput"
+          },
+          "cost": 3,
+          "worst_setting_mean": 0.08206503838062977,
+          "lowest_case_share": 0.0,
+          "max_regret": 0.020273003682552693,
+          "is_previous_portfolio": false,
+          "settings": [
+            {
+              "stress": "moderate",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.4882151348876936,
+              "regret": 0.0008728918704190014
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.5250934782747165,
+              "regret": 0.000748799280426149
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.5619718216617394,
+              "regret": 0.0011226040657000835
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.08206503838062977,
+              "regret": 0.007284971164909726
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.13400583124375,
+              "regret": 0.011783027726727624
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.18594662410687024,
+              "regret": 0.020273003682552693
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.14772327715743283,
+              "regret": 0.004587921675420686
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.20588082488270823,
+              "regret": 0.006394346641107135
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.26403837260798363,
+              "regret": 0.014279672469711846
+            }
+          ]
+        },
+        {
+          "choices": {
+            "ab": "throughput",
+            "bc": "throughput",
+            "nt": "baseline"
+          },
+          "cost": 2,
+          "worst_setting_mean": 0.06920218682055503,
+          "lowest_case_share": 0.0,
+          "max_regret": 0.021083444757764025,
+          "is_previous_portfolio": false,
+          "settings": [
+            {
+              "stress": "moderate",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.4736000267581126,
+              "regret": 0.015488000000000002
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.5180982775551426,
+              "regret": 0.007744000000000084
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.5625965283521727,
+              "regret": 0.0004978973752668425
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.06920218682055503,
+              "regret": 0.02014782272498447
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.137710907304989,
+              "regret": 0.008077951665488636
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.20621962778942293,
+              "regret": 0.0
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.1312277540750895,
+              "regret": 0.021083444757764025
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.20477289957639253,
+              "regret": 0.007502271947422839
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.2783180450776955,
+              "regret": 0.0
+            }
+          ]
+        },
+        {
+          "choices": {
+            "ab": "throughput",
+            "bc": "throughput",
+            "nt": "throughput"
+          },
+          "cost": 3,
+          "worst_setting_mean": 0.06920218682055503,
+          "lowest_case_share": 0.0,
+          "max_regret": 0.021083444757764025,
+          "is_previous_portfolio": false,
+          "settings": [
+            {
+              "stress": "moderate",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.47398559848551924,
+              "regret": 0.015102428272593338
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.5185400121064794,
+              "regret": 0.007302265448663303
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.5630944257274395,
+              "regret": 0.0
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.06920218682055503,
+              "regret": 0.02014782272498447
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.137710907304989,
+              "regret": 0.008077951665488636
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.20621962778942293,
+              "regret": 0.0
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.1312277540750895,
+              "regret": 0.021083444757764025
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.20477289957639253,
+              "regret": 0.007502271947422839
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.2783180450776955,
+              "regret": 0.0
+            }
+          ]
+        },
+        {
+          "choices": {
+            "ab": "baseline",
+            "bc": "combined",
+            "nt": "baseline"
+          },
+          "cost": 3,
+          "worst_setting_mean": 0.06826442887879529,
+          "lowest_case_share": 0.0,
+          "max_regret": 0.021085580666744208,
+          "is_previous_portfolio": false,
+          "settings": [
+            {
+              "stress": "moderate",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.4828699730056354,
+              "regret": 0.006218053752477193
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.5229456314728572,
+              "regret": 0.002896646082285459
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.563021289940079,
+              "regret": 7.313578736045656e-05
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.06826442887879529,
+              "regret": 0.021085580666744208
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.12910148618983633,
+              "regret": 0.016687372780641307
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.18993854350087738,
+              "regret": 0.01628108428854555
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.13524113980669908,
+              "regret": 0.017070059026154438
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.20267920663880049,
+              "regret": 0.00959596488501488
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.2701172734709019,
+              "regret": 0.008200771606793555
+            }
+          ]
+        },
+        {
+          "choices": {
+            "ab": "baseline",
+            "bc": "continuity",
+            "nt": "baseline"
+          },
+          "cost": 2,
+          "worst_setting_mean": 0.06605707750327633,
+          "lowest_case_share": 0.0,
+          "max_regret": 0.023292932042263167,
+          "is_previous_portfolio": false,
+          "settings": [
+            {
+              "stress": "moderate",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.4816091532520696,
+              "regret": 0.007478873506042982
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.5217511452888177,
+              "regret": 0.004091132266324959
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.5618931373255659,
+              "regret": 0.0012012884018736125
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.06605707750327633,
+              "regret": 0.023292932042263167
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.12600185080507328,
+              "regret": 0.01978700816540435
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.18594662410687024,
+              "regret": 0.020273003682552693
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.13101595023321747,
+              "regret": 0.021295248599636052
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.19752716142060053,
+              "regret": 0.014748010103214831
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.26403837260798363,
+              "regret": 0.014279672469711846
+            }
+          ]
+        },
+        {
+          "choices": {
+            "ab": "baseline",
+            "bc": "continuity",
+            "nt": "throughput"
+          },
+          "cost": 3,
+          "worst_setting_mean": 0.06605707750327633,
+          "lowest_case_share": 0.0,
+          "max_regret": 0.023292932042263167,
+          "is_previous_portfolio": false,
+          "settings": [
+            {
+              "stress": "moderate",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.4819947249794762,
+              "regret": 0.007093301778636374
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.5221928798401544,
+              "regret": 0.0036493977149882895
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.5623910347008326,
+              "regret": 0.000703391026606881
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.06605707750327633,
+              "regret": 0.023292932042263167
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.12600185080507328,
+              "regret": 0.01978700816540435
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.18594662410687024,
+              "regret": 0.020273003682552693
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.13101595023321747,
+              "regret": 0.021295248599636052
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.19752716142060053,
+              "regret": 0.014748010103214831
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.26403837260798363,
+              "regret": 0.014279672469711846
+            }
+          ]
+        },
+        {
+          "choices": {
+            "ab": "throughput",
+            "bc": "baseline",
+            "nt": "baseline"
+          },
+          "cost": 1,
+          "worst_setting_mean": 0.06759939664979604,
+          "lowest_case_share": 0.0,
+          "max_regret": 0.0244854879744211,
+          "is_previous_portfolio": false,
+          "settings": [
+            {
+              "stress": "moderate",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.47234156316028697,
+              "regret": 0.01674646359782561
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.5169077437233798,
+              "regret": 0.008934533831762903
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.5614739242864726,
+              "regret": 0.001620501440966926
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.06759939664979604,
+              "regret": 0.021750612895743454
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.13491355252260592,
+              "regret": 0.010875306447871713
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.20222770839541582,
+              "regret": 0.003991919394007115
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.12782571085843242,
+              "regret": 0.0244854879744211
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.2000324275366048,
+              "regret": 0.012242743987210564
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.2722391442147772,
+              "regret": 0.006078900862918291
+            }
+          ]
+        },
+        {
+          "choices": {
+            "ab": "throughput",
+            "bc": "baseline",
+            "nt": "throughput"
+          },
+          "cost": 2,
+          "worst_setting_mean": 0.06759939664979604,
+          "lowest_case_share": 0.0,
+          "max_regret": 0.0244854879744211,
+          "is_previous_portfolio": false,
+          "settings": [
+            {
+              "stress": "moderate",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.47272713488769363,
+              "regret": 0.016360891870418948
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.5173494782747166,
+              "regret": 0.008492799280426122
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.5619718216617394,
+              "regret": 0.0011226040657000835
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.06759939664979604,
+              "regret": 0.021750612895743454
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.13491355252260592,
+              "regret": 0.010875306447871713
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.20222770839541582,
+              "regret": 0.003991919394007115
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.12782571085843242,
+              "regret": 0.0244854879744211
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.2000324275366048,
+              "regret": 0.012242743987210564
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.2722391442147772,
+              "regret": 0.006078900862918291
+            }
+          ]
+        },
+        {
+          "choices": {
+            "ab": "throughput",
+            "bc": "baseline",
+            "nt": "continuity"
+          },
+          "cost": 3,
+          "worst_setting_mean": 0.06759939664979604,
+          "lowest_case_share": 0.0,
+          "max_regret": 0.0244854879744211,
+          "is_previous_portfolio": false,
+          "settings": [
+            {
+              "stress": "moderate",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.4734861462417625,
+              "regret": 0.015601880516350086
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.5174800352641176,
+              "regret": 0.008362242291025113
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.5614739242864726,
+              "regret": 0.001620501440966926
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.06759939664979604,
+              "regret": 0.021750612895743454
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.13491355252260592,
+              "regret": 0.010875306447871713
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.20222770839541582,
+              "regret": 0.003991919394007115
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.12782571085843242,
+              "regret": 0.0244854879744211
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.2000324275366048,
+              "regret": 0.012242743987210564
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.2722391442147772,
+              "regret": 0.006078900862918291
+            }
+          ]
+        },
+        {
+          "choices": {
+            "ab": "baseline",
+            "bc": "throughput",
+            "nt": "baseline"
+          },
+          "cost": 1,
+          "worst_setting_mean": 0.06391246253520656,
+          "lowest_case_share": 0.0,
+          "max_regret": 0.025437547010332934,
+          "is_previous_portfolio": false,
+          "settings": [
+            {
+              "stress": "moderate",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.4736000267581126,
+              "regret": 0.015488000000000002
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.5180982775551426,
+              "regret": 0.007744000000000084
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.5625965283521727,
+              "regret": 0.0004978973752668425
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.06391246253520656,
+              "regret": 0.025437547010332934
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.12692550301804198,
+              "regret": 0.018863355952435656
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.18993854350087738,
+              "regret": 0.01628108428854555
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.12754642770079985,
+              "regret": 0.024764771132053665
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.19883185058585087,
+              "regret": 0.013443320937964492
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.2701172734709019,
+              "regret": 0.008200771606793555
+            }
+          ]
+        },
+        {
+          "choices": {
+            "ab": "baseline",
+            "bc": "throughput",
+            "nt": "throughput"
+          },
+          "cost": 2,
+          "worst_setting_mean": 0.06391246253520656,
+          "lowest_case_share": 0.0,
+          "max_regret": 0.025437547010332934,
+          "is_previous_portfolio": false,
+          "settings": [
+            {
+              "stress": "moderate",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.47398559848551924,
+              "regret": 0.015102428272593338
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.5185400121064794,
+              "regret": 0.007302265448663303
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.5630944257274395,
+              "regret": 0.0
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.06391246253520656,
+              "regret": 0.025437547010332934
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.12692550301804198,
+              "regret": 0.018863355952435656
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.18993854350087738,
+              "regret": 0.01628108428854555
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.12754642770079985,
+              "regret": 0.024764771132053665
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.19883185058585087,
+              "regret": 0.013443320937964492
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.2701172734709019,
+              "regret": 0.008200771606793555
+            }
+          ]
+        },
+        {
+          "choices": {
+            "ab": "baseline",
+            "bc": "throughput",
+            "nt": "continuity"
+          },
+          "cost": 3,
+          "worst_setting_mean": 0.06391246253520656,
+          "lowest_case_share": 0.0,
+          "max_regret": 0.025437547010332934,
+          "is_previous_portfolio": false,
+          "settings": [
+            {
+              "stress": "moderate",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.47474460983958805,
+              "regret": 0.014343416918524532
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.5186705690958804,
+              "regret": 0.007171708459262294
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.5625965283521727,
+              "regret": 0.0004978973752668425
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.06391246253520656,
+              "regret": 0.025437547010332934
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.12692550301804198,
+              "regret": 0.018863355952435656
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.18993854350087738,
+              "regret": 0.01628108428854555
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.12754642770079985,
+              "regret": 0.024764771132053665
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.19883185058585087,
+              "regret": 0.013443320937964492
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.2701172734709019,
+              "regret": 0.008200771606793555
+            }
+          ]
+        },
+        {
+          "choices": {
+            "ab": "baseline",
+            "bc": "baseline",
+            "nt": "baseline"
+          },
+          "cost": 0,
+          "worst_setting_mean": 0.06230967236444759,
+          "lowest_case_share": 0.0,
+          "max_regret": 0.02816681434871074,
+          "is_previous_portfolio": false,
+          "settings": [
+            {
+              "stress": "moderate",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.47234156316028697,
+              "regret": 0.01674646359782561
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.5169077437233798,
+              "regret": 0.008934533831762903
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.5614739242864726,
+              "regret": 0.001620501440966926
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.06230967236444759,
+              "regret": 0.02704033718109191
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.12412814823565893,
+              "regret": 0.021660710734818706
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.18594662410687024,
+              "regret": 0.020273003682552693
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.12414438448414278,
+              "regret": 0.02816681434871074
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.19409137854606318,
+              "regret": 0.01818379297775219
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.26403837260798363,
+              "regret": 0.014279672469711846
+            }
+          ]
+        },
+        {
+          "choices": {
+            "ab": "baseline",
+            "bc": "baseline",
+            "nt": "throughput"
+          },
+          "cost": 1,
+          "worst_setting_mean": 0.06230967236444759,
+          "lowest_case_share": 0.0,
+          "max_regret": 0.02816681434871074,
+          "is_previous_portfolio": false,
+          "settings": [
+            {
+              "stress": "moderate",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.47272713488769363,
+              "regret": 0.016360891870418948
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.5173494782747166,
+              "regret": 0.008492799280426122
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.5619718216617394,
+              "regret": 0.0011226040657000835
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.06230967236444759,
+              "regret": 0.02704033718109191
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.12412814823565893,
+              "regret": 0.021660710734818706
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.18594662410687024,
+              "regret": 0.020273003682552693
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.12414438448414278,
+              "regret": 0.02816681434871074
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.19409137854606318,
+              "regret": 0.01818379297775219
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.26403837260798363,
+              "regret": 0.014279672469711846
+            }
+          ]
+        },
+        {
+          "choices": {
+            "ab": "baseline",
+            "bc": "baseline",
+            "nt": "continuity"
+          },
+          "cost": 2,
+          "worst_setting_mean": 0.06230967236444759,
+          "lowest_case_share": 0.0,
+          "max_regret": 0.02816681434871074,
+          "is_previous_portfolio": false,
+          "settings": [
+            {
+              "stress": "moderate",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.4734861462417625,
+              "regret": 0.015601880516350086
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.5174800352641176,
+              "regret": 0.008362242291025113
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.5614739242864726,
+              "regret": 0.001620501440966926
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.06230967236444759,
+              "regret": 0.02704033718109191
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.12412814823565893,
+              "regret": 0.021660710734818706
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.18594662410687024,
+              "regret": 0.020273003682552693
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.12414438448414278,
+              "regret": 0.02816681434871074
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.19409137854606318,
+              "regret": 0.01818379297775219
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.26403837260798363,
+              "regret": 0.014279672469711846
+            }
+          ]
+        },
+        {
+          "choices": {
+            "ab": "baseline",
+            "bc": "baseline",
+            "nt": "combined"
+          },
+          "cost": 3,
+          "worst_setting_mean": 0.06230967236444759,
+          "lowest_case_share": 0.0,
+          "max_regret": 0.02816681434871074,
+          "is_previous_portfolio": false,
+          "settings": [
+            {
+              "stress": "moderate",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.4738980069505832,
+              "regret": 0.015190019807529376
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.5179349143061613,
+              "regret": 0.007907363248981336
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.5619718216617394,
+              "regret": 0.0011226040657000835
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.06230967236444759,
+              "regret": 0.02704033718109191
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.12412814823565893,
+              "regret": 0.021660710734818706
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.18594662410687024,
+              "regret": 0.020273003682552693
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.12414438448414278,
+              "regret": 0.02816681434871074
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.19409137854606318,
+              "regret": 0.01818379297775219
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.26403837260798363,
+              "regret": 0.014279672469711846
+            }
+          ]
+        }
+      ]
+    },
+    "8": {
+      "minimax_regret": {
+        "choices": {
+          "ab": "continuity",
+          "bc": "baseline",
+          "nt": "throughput"
+        },
+        "cost": 3,
+        "worst_setting_mean": 0.4262446168214382,
+        "lowest_case_share": 0.12715296892222586,
+        "max_regret": 0.0049649236280779885,
+        "is_previous_portfolio": false,
+        "settings": [
+          {
+            "stress": "moderate",
+            "shared_weight": 0.0,
+            "mean_arrival_share": 0.803136,
+            "regret": 0.0
+          },
+          {
+            "stress": "moderate",
+            "shared_weight": 0.5,
+            "mean_arrival_share": 0.861568,
+            "regret": 0.0
+          },
+          {
+            "stress": "moderate",
+            "shared_weight": 1.0,
+            "mean_arrival_share": 0.9199999999999999,
+            "regret": 0.0
+          },
+          {
+            "stress": "sensitivity",
+            "shared_weight": 0.0,
+            "mean_arrival_share": 0.4262446168214382,
+            "regret": 0.004828647976872935
+          },
+          {
+            "stress": "sensitivity",
+            "shared_weight": 0.5,
+            "mean_arrival_share": 0.5255908686088778,
+            "regret": 0.0009000244516241818
+          },
+          {
+            "stress": "sensitivity",
+            "shared_weight": 1.0,
+            "mean_arrival_share": 0.6249371203963175,
+            "regret": 0.0049649236280779885
+          },
+          {
+            "stress": "severe",
+            "shared_weight": 0.0,
+            "mean_arrival_share": 0.5427096668423453,
+            "regret": 0.0
+          },
+          {
+            "stress": "severe",
+            "shared_weight": 0.5,
+            "mean_arrival_share": 0.645545012423737,
+            "regret": 0.0
+          },
+          {
+            "stress": "severe",
+            "shared_weight": 1.0,
+            "mean_arrival_share": 0.7483803580051287,
+            "regret": 0.0015925685557632852
+          }
+        ]
+      },
+      "maximin": {
+        "choices": {
+          "ab": "continuity",
+          "bc": "throughput",
+          "nt": "baseline"
+        },
+        "cost": 3,
+        "worst_setting_mean": 0.43107326479831115,
+        "lowest_case_share": 0.11936168234487643,
+        "max_regret": 0.007993522701702616,
+        "is_previous_portfolio": false,
+        "settings": [
+          {
+            "stress": "moderate",
+            "shared_weight": 0.0,
+            "mean_arrival_share": 0.803136,
+            "regret": 0.0
+          },
+          {
+            "stress": "moderate",
+            "shared_weight": 0.5,
+            "mean_arrival_share": 0.861568,
+            "regret": 0.0
+          },
+          {
+            "stress": "moderate",
+            "shared_weight": 1.0,
+            "mean_arrival_share": 0.9199999999999999,
+            "regret": 0.0
+          },
+          {
+            "stress": "sensitivity",
+            "shared_weight": 0.0,
+            "mean_arrival_share": 0.43107326479831115,
+            "regret": 0.0
+          },
+          {
+            "stress": "sensitivity",
+            "shared_weight": 0.5,
+            "mean_arrival_share": 0.526490893060502,
+            "regret": 0.0
+          },
+          {
+            "stress": "sensitivity",
+            "shared_weight": 1.0,
+            "mean_arrival_share": 0.6219085213226929,
+            "regret": 0.007993522701702616
+          },
+          {
+            "stress": "severe",
+            "shared_weight": 0.0,
+            "mean_arrival_share": 0.5414021140306323,
+            "regret": 0.0013075528117130197
+          },
+          {
+            "stress": "severe",
+            "shared_weight": 0.5,
+            "mean_arrival_share": 0.6424416922174702,
+            "regret": 0.003103320206266802
+          },
+          {
+            "stress": "severe",
+            "shared_weight": 1.0,
+            "mean_arrival_share": 0.7434812704043079,
+            "regret": 0.006491656156584091
+          }
+        ]
+      },
+      "prior_design": {
+        "choices": {
+          "ab": "combined",
+          "bc": "baseline",
+          "nt": "baseline"
+        },
+        "cost": 3,
+        "worst_setting_mean": 0.42364752129565514,
+        "lowest_case_share": 0.11936168234487643,
+        "max_regret": 0.012958446329780493,
+        "is_previous_portfolio": true,
+        "settings": [
+          {
+            "stress": "moderate",
+            "shared_weight": 0.0,
+            "mean_arrival_share": 0.803136,
+            "regret": 0.0
+          },
+          {
+            "stress": "moderate",
+            "shared_weight": 0.5,
+            "mean_arrival_share": 0.861568,
+            "regret": 0.0
+          },
+          {
+            "stress": "moderate",
+            "shared_weight": 1.0,
+            "mean_arrival_share": 0.9199999999999999,
+            "regret": 0.0
+          },
+          {
+            "stress": "sensitivity",
+            "shared_weight": 0.0,
+            "mean_arrival_share": 0.42364752129565514,
+            "regret": 0.007425743502656013
+          },
+          {
+            "stress": "sensitivity",
+            "shared_weight": 0.5,
+            "mean_arrival_share": 0.5202955594951351,
+            "regret": 0.006195333565366945
+          },
+          {
+            "stress": "sensitivity",
+            "shared_weight": 1.0,
+            "mean_arrival_share": 0.616943597694615,
+            "regret": 0.012958446329780493
+          },
+          {
+            "stress": "severe",
+            "shared_weight": 0.0,
+            "mean_arrival_share": 0.5397955623936548,
+            "regret": 0.0029141044486905576
+          },
+          {
+            "stress": "severe",
+            "shared_weight": 0.5,
+            "mean_arrival_share": 0.6408421321210996,
+            "regret": 0.0047028803026373245
+          },
+          {
+            "stress": "severe",
+            "shared_weight": 1.0,
+            "mean_arrival_share": 0.7418887018485446,
+            "regret": 0.008084224712347376
+          }
+        ]
+      },
+      "all_feasible_portfolios": [
+        {
+          "choices": {
+            "ab": "continuity",
+            "bc": "baseline",
+            "nt": "throughput"
+          },
+          "cost": 3,
+          "worst_setting_mean": 0.4262446168214382,
+          "lowest_case_share": 0.12715296892222586,
+          "max_regret": 0.0049649236280779885,
+          "is_previous_portfolio": false,
+          "settings": [
+            {
+              "stress": "moderate",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.803136,
+              "regret": 0.0
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.861568,
+              "regret": 0.0
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.9199999999999999,
+              "regret": 0.0
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.4262446168214382,
+              "regret": 0.004828647976872935
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.5255908686088778,
+              "regret": 0.0009000244516241818
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.6249371203963175,
+              "regret": 0.0049649236280779885
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.5427096668423453,
+              "regret": 0.0
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.645545012423737,
+              "regret": 0.0
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.7483803580051287,
+              "regret": 0.0015925685557632852
+            }
+          ]
+        },
+        {
+          "choices": {
+            "ab": "continuity",
+            "bc": "throughput",
+            "nt": "baseline"
+          },
+          "cost": 3,
+          "worst_setting_mean": 0.43107326479831115,
+          "lowest_case_share": 0.11936168234487643,
+          "max_regret": 0.007993522701702616,
+          "is_previous_portfolio": false,
+          "settings": [
+            {
+              "stress": "moderate",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.803136,
+              "regret": 0.0
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.861568,
+              "regret": 0.0
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.9199999999999999,
+              "regret": 0.0
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.43107326479831115,
+              "regret": 0.0
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.526490893060502,
+              "regret": 0.0
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.6219085213226929,
+              "regret": 0.007993522701702616
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.5414021140306323,
+              "regret": 0.0013075528117130197
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.6424416922174702,
+              "regret": 0.003103320206266802
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.7434812704043079,
+              "regret": 0.006491656156584091
+            }
+          ]
+        },
+        {
+          "choices": {
+            "ab": "baseline",
+            "bc": "throughput",
+            "nt": "continuity"
+          },
+          "cost": 3,
+          "worst_setting_mean": 0.4227962277831933,
+          "lowest_case_share": 0.1643840712995228,
+          "max_regret": 0.008277037015117839,
+          "is_previous_portfolio": false,
+          "settings": [
+            {
+              "stress": "moderate",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.803136,
+              "regret": 0.0
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.861568,
+              "regret": 0.0
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.9199999999999999,
+              "regret": 0.0
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.4227962277831933,
+              "regret": 0.008277037015117839
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.5223523745529431,
+              "regret": 0.004138518507558864
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.6219085213226929,
+              "regret": 0.007993522701702616
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.5376751237268236,
+              "regret": 0.005034543115521761
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.6405781970655657,
+              "regret": 0.004966815358171228
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.7434812704043079,
+              "regret": 0.006491656156584091
+            }
+          ]
+        },
+        {
+          "choices": {
+            "ab": "baseline",
+            "bc": "baseline",
+            "nt": "combined"
+          },
+          "cost": 3,
+          "worst_setting_mean": 0.41894718601341396,
+          "lowest_case_share": 0.17511417649815317,
+          "max_regret": 0.012126078784897187,
+          "is_previous_portfolio": false,
+          "settings": [
+            {
+              "stress": "moderate",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.803136,
+              "regret": 0.0
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.861568,
+              "regret": 0.0
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.9199999999999999,
+              "regret": 0.0
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.41894718601341396,
+              "regret": 0.012126078784897187
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.5219421532048657,
+              "regret": 0.004548739855636308
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.6249371203963175,
+              "regret": 0.0049649236280779885
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.539700329126647,
+              "regret": 0.0030093377156983347
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.6440403435658878,
+              "regret": 0.0015046688578491674
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.7483803580051287,
+              "regret": 0.0015925685557632852
+            }
+          ]
+        },
+        {
+          "choices": {
+            "ab": "continuity",
+            "bc": "baseline",
+            "nt": "baseline"
+          },
+          "cost": 2,
+          "worst_setting_mean": 0.42364752129565514,
+          "lowest_case_share": 0.11936168234487643,
+          "max_regret": 0.012958446329780493,
+          "is_previous_portfolio": false,
+          "settings": [
+            {
+              "stress": "moderate",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.803136,
+              "regret": 0.0
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.861568,
+              "regret": 0.0
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.9199999999999999,
+              "regret": 0.0
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.42364752129565514,
+              "regret": 0.007425743502656013
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.5202955594951351,
+              "regret": 0.006195333565366945
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.616943597694615,
+              "regret": 0.012958446329780493
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.5397955623936548,
+              "regret": 0.0029141044486905576
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.6408421321210996,
+              "regret": 0.0047028803026373245
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.7418887018485446,
+              "regret": 0.008084224712347376
+            }
+          ]
+        },
+        {
+          "choices": {
+            "ab": "combined",
+            "bc": "baseline",
+            "nt": "baseline"
+          },
+          "cost": 3,
+          "worst_setting_mean": 0.42364752129565514,
+          "lowest_case_share": 0.11936168234487643,
+          "max_regret": 0.012958446329780493,
+          "is_previous_portfolio": true,
+          "settings": [
+            {
+              "stress": "moderate",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.803136,
+              "regret": 0.0
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.861568,
+              "regret": 0.0
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.9199999999999999,
+              "regret": 0.0
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.42364752129565514,
+              "regret": 0.007425743502656013
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.5202955594951351,
+              "regret": 0.006195333565366945
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.616943597694615,
+              "regret": 0.012958446329780493
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.5397955623936548,
+              "regret": 0.0029141044486905576
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.6408421321210996,
+              "regret": 0.0047028803026373245
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.7418887018485446,
+              "regret": 0.008084224712347376
+            }
+          ]
+        },
+        {
+          "choices": {
+            "ab": "baseline",
+            "bc": "baseline",
+            "nt": "continuity"
+          },
+          "cost": 2,
+          "worst_setting_mean": 0.4153704842805372,
+          "lowest_case_share": 0.1643840712995228,
+          "max_regret": 0.015702780517773962,
+          "is_previous_portfolio": false,
+          "settings": [
+            {
+              "stress": "moderate",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.803136,
+              "regret": 0.0
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.861568,
+              "regret": 0.0
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.9199999999999999,
+              "regret": 0.0
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.4153704842805372,
+              "regret": 0.015702780517773962
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.5161570409875761,
+              "regret": 0.01033385207292592
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.616943597694615,
+              "regret": 0.012958446329780493
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.536068572089846,
+              "regret": 0.006641094752499299
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.6389786369691953,
+              "regret": 0.00656637545454164
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.7418887018485446,
+              "regret": 0.008084224712347376
+            }
+          ]
+        },
+        {
+          "choices": {
+            "ab": "throughput",
+            "bc": "baseline",
+            "nt": "continuity"
+          },
+          "cost": 3,
+          "worst_setting_mean": 0.4153704842805372,
+          "lowest_case_share": 0.1643840712995228,
+          "max_regret": 0.015702780517773962,
+          "is_previous_portfolio": false,
+          "settings": [
+            {
+              "stress": "moderate",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.803136,
+              "regret": 0.0
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.861568,
+              "regret": 0.0
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.9199999999999999,
+              "regret": 0.0
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.4153704842805372,
+              "regret": 0.015702780517773962
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.5161570409875761,
+              "regret": 0.01033385207292592
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.616943597694615,
+              "regret": 0.012958446329780493
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.536068572089846,
+              "regret": 0.006641094752499299
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.6389786369691953,
+              "regret": 0.00656637545454164
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.7418887018485446,
+              "regret": 0.008084224712347376
+            }
+          ]
+        },
+        {
+          "choices": {
+            "ab": "baseline",
+            "bc": "throughput",
+            "nt": "throughput"
+          },
+          "cost": 2,
+          "worst_setting_mean": 0.41038586032409435,
+          "lowest_case_share": 0.12715296892222586,
+          "max_regret": 0.023082948363022493,
+          "is_previous_portfolio": false,
+          "settings": [
+            {
+              "stress": "moderate",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.7876479999999999,
+              "regret": 0.015488000000000057
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.853824,
+              "regret": 0.007743999999999973
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.9199999999999999,
+              "regret": 0.0
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.41038586032409435,
+              "regret": 0.020687404474216797
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.5201439521742449,
+              "regret": 0.006346940886257091
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.6299020440243955,
+              "regret": 0.0
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.5196267184793228,
+              "regret": 0.023082948363022493
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.6347998225201074,
+              "regret": 0.010745189903629604
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.749972926560892,
+              "regret": 0.0
+            }
+          ]
+        },
+        {
+          "choices": {
+            "ab": "throughput",
+            "bc": "throughput",
+            "nt": "throughput"
+          },
+          "cost": 3,
+          "worst_setting_mean": 0.41038586032409435,
+          "lowest_case_share": 0.12715296892222586,
+          "max_regret": 0.023082948363022493,
+          "is_previous_portfolio": false,
+          "settings": [
+            {
+              "stress": "moderate",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.7876479999999999,
+              "regret": 0.015488000000000057
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.853824,
+              "regret": 0.007743999999999973
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.9199999999999999,
+              "regret": 0.0
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.41038586032409435,
+              "regret": 0.020687404474216797
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.5201439521742449,
+              "regret": 0.006346940886257091
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.6299020440243955,
+              "regret": 0.0
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.5196267184793228,
+              "regret": 0.023082948363022493
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.6347998225201074,
+              "regret": 0.010745189903629604
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.749972926560892,
+              "regret": 0.0
+            }
+          ]
+        },
+        {
+          "choices": {
+            "ab": "baseline",
+            "bc": "continuity",
+            "nt": "throughput"
+          },
+          "cost": 3,
+          "worst_setting_mean": 0.41063592038277297,
+          "lowest_case_share": 0.12715296892222586,
+          "max_regret": 0.02356279775394665,
+          "is_previous_portfolio": false,
+          "settings": [
+            {
+              "stress": "moderate",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.7876479999999999,
+              "regret": 0.015488000000000057
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.853824,
+              "regret": 0.007743999999999973
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.9199999999999999,
+              "regret": 0.0
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.41063592038277297,
+              "regret": 0.020437344415538183
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.5183976075738456,
+              "regret": 0.008093285486656443
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.626159294764918,
+              "regret": 0.0037427492594774847
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.5191468690883987,
+              "regret": 0.02356279775394665
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.6339758521248103,
+              "regret": 0.011569160298926628
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.7488048351612221,
+              "regret": 0.0011680913996698905
+            }
+          ]
+        },
+        {
+          "choices": {
+            "ab": "baseline",
+            "bc": "combined",
+            "nt": "baseline"
+          },
+          "cost": 3,
+          "worst_setting_mean": 0.41442840833630884,
+          "lowest_case_share": 0.11936168234487643,
+          "max_regret": 0.025356125652926553,
+          "is_previous_portfolio": false,
+          "settings": [
+            {
+              "stress": "moderate",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.7876479999999999,
+              "regret": 0.015488000000000057
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.853824,
+              "regret": 0.007743999999999973
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.9199999999999999,
+              "regret": 0.0
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.41442840833630884,
+              "regret": 0.01664485646200231
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.5187648420109772,
+              "regret": 0.00772605104952484
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.6231012756856456,
+              "regret": 0.006800768338749985
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.5173535411894188,
+              "regret": 0.025356125652926553
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.6305882017604271,
+              "regret": 0.014956810663309894
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.7438228623314354,
+              "regret": 0.006150064229456631
+            }
+          ]
+        },
+        {
+          "choices": {
+            "ab": "baseline",
+            "bc": "throughput",
+            "nt": "baseline"
+          },
+          "cost": 1,
+          "worst_setting_mean": 0.4077887647983112,
+          "lowest_case_share": 0.11936168234487643,
+          "max_regret": 0.02599705281171305,
+          "is_previous_portfolio": false,
+          "settings": [
+            {
+              "stress": "moderate",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.7876479999999999,
+              "regret": 0.015488000000000057
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.853824,
+              "regret": 0.007743999999999973
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.9199999999999999,
+              "regret": 0.0
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.4077887647983112,
+              "regret": 0.02328449999999993
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.514848643060502,
+              "regret": 0.011642249999999965
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.6219085213226929,
+              "regret": 0.007993522701702616
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.5167126140306323,
+              "regret": 0.02599705281171305
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.6300969422174701,
+              "regret": 0.015448070206266817
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.7434812704043079,
+              "regret": 0.006491656156584091
+            }
+          ]
+        },
+        {
+          "choices": {
+            "ab": "throughput",
+            "bc": "throughput",
+            "nt": "baseline"
+          },
+          "cost": 2,
+          "worst_setting_mean": 0.4077887647983112,
+          "lowest_case_share": 0.11936168234487643,
+          "max_regret": 0.02599705281171305,
+          "is_previous_portfolio": false,
+          "settings": [
+            {
+              "stress": "moderate",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.7876479999999999,
+              "regret": 0.015488000000000057
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.853824,
+              "regret": 0.007743999999999973
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.9199999999999999,
+              "regret": 0.0
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.4077887647983112,
+              "regret": 0.02328449999999993
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.514848643060502,
+              "regret": 0.011642249999999965
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.6219085213226929,
+              "regret": 0.007993522701702616
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.5167126140306323,
+              "regret": 0.02599705281171305
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.6300969422174701,
+              "regret": 0.015448070206266817
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.7434812704043079,
+              "regret": 0.006491656156584091
+            }
+          ]
+        },
+        {
+          "choices": {
+            "ab": "baseline",
+            "bc": "continuity",
+            "nt": "baseline"
+          },
+          "cost": 2,
+          "worst_setting_mean": 0.4080388248569899,
+          "lowest_case_share": 0.11936168234487643,
+          "max_regret": 0.02647690220263721,
+          "is_previous_portfolio": false,
+          "settings": [
+            {
+              "stress": "moderate",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.7876479999999999,
+              "regret": 0.015488000000000057
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.853824,
+              "regret": 0.007743999999999973
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.9199999999999999,
+              "regret": 0.0
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.4080388248569899,
+              "regret": 0.02303443994132126
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.5131022984601027,
+              "regret": 0.013388594600399317
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.6181657720632155,
+              "regret": 0.01173627196117999
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.5162327646397081,
+              "regret": 0.02647690220263721
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.6292729718221731,
+              "regret": 0.016272040601563842
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.742313179004638,
+              "regret": 0.007659747556253982
+            }
+          ]
+        },
+        {
+          "choices": {
+            "ab": "throughput",
+            "bc": "continuity",
+            "nt": "baseline"
+          },
+          "cost": 3,
+          "worst_setting_mean": 0.4080388248569899,
+          "lowest_case_share": 0.11936168234487643,
+          "max_regret": 0.02647690220263721,
+          "is_previous_portfolio": false,
+          "settings": [
+            {
+              "stress": "moderate",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.7876479999999999,
+              "regret": 0.015488000000000057
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.853824,
+              "regret": 0.007743999999999973
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.9199999999999999,
+              "regret": 0.0
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.4080388248569899,
+              "regret": 0.02303443994132126
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.5131022984601027,
+              "regret": 0.013388594600399317
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.6181657720632155,
+              "regret": 0.01173627196117999
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.5162327646397081,
+              "regret": 0.02647690220263721
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.6292729718221731,
+              "regret": 0.016272040601563842
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.742313179004638,
+              "regret": 0.007659747556253982
+            }
+          ]
+        },
+        {
+          "choices": {
+            "ab": "baseline",
+            "bc": "baseline",
+            "nt": "throughput"
+          },
+          "cost": 1,
+          "worst_setting_mean": 0.40296011682143823,
+          "lowest_case_share": 0.12715296892222586,
+          "max_regret": 0.02811314797687292,
+          "is_previous_portfolio": false,
+          "settings": [
+            {
+              "stress": "moderate",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.7876479999999999,
+              "regret": 0.015488000000000057
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.853824,
+              "regret": 0.007743999999999973
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.9199999999999999,
+              "regret": 0.0
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.40296011682143823,
+              "regret": 0.02811314797687292
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.5139486186088779,
+              "regret": 0.012542274451624147
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.6249371203963175,
+              "regret": 0.0049649236280779885
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.5180201668423453,
+              "regret": 0.02468950000000003
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.633200262423737,
+              "regret": 0.012344750000000015
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.7483803580051287,
+              "regret": 0.0015925685557632852
+            }
+          ]
+        },
+        {
+          "choices": {
+            "ab": "throughput",
+            "bc": "baseline",
+            "nt": "throughput"
+          },
+          "cost": 2,
+          "worst_setting_mean": 0.40296011682143823,
+          "lowest_case_share": 0.12715296892222586,
+          "max_regret": 0.02811314797687292,
+          "is_previous_portfolio": false,
+          "settings": [
+            {
+              "stress": "moderate",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.7876479999999999,
+              "regret": 0.015488000000000057
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.853824,
+              "regret": 0.007743999999999973
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.9199999999999999,
+              "regret": 0.0
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.40296011682143823,
+              "regret": 0.02811314797687292
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.5139486186088779,
+              "regret": 0.012542274451624147
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.6249371203963175,
+              "regret": 0.0049649236280779885
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.5180201668423453,
+              "regret": 0.02468950000000003
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.633200262423737,
+              "regret": 0.012344750000000015
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.7483803580051287,
+              "regret": 0.0015925685557632852
+            }
+          ]
+        },
+        {
+          "choices": {
+            "ab": "baseline",
+            "bc": "baseline",
+            "nt": "baseline"
+          },
+          "cost": 0,
+          "worst_setting_mean": 0.40036302129565504,
+          "lowest_case_share": 0.11936168234487643,
+          "max_regret": 0.03071024350265611,
+          "is_previous_portfolio": false,
+          "settings": [
+            {
+              "stress": "moderate",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.7876479999999999,
+              "regret": 0.015488000000000057
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.853824,
+              "regret": 0.007743999999999973
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.9199999999999999,
+              "regret": 0.0
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.40036302129565504,
+              "regret": 0.03071024350265611
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.508653309495135,
+              "regret": 0.01783758356536702
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.616943597694615,
+              "regret": 0.012958446329780493
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.5151060623936549,
+              "regret": 0.027603604448690477
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.6284973821210996,
+              "regret": 0.01704763030263734
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.7418887018485446,
+              "regret": 0.008084224712347376
+            }
+          ]
+        },
+        {
+          "choices": {
+            "ab": "throughput",
+            "bc": "baseline",
+            "nt": "baseline"
+          },
+          "cost": 1,
+          "worst_setting_mean": 0.40036302129565504,
+          "lowest_case_share": 0.11936168234487643,
+          "max_regret": 0.03071024350265611,
+          "is_previous_portfolio": false,
+          "settings": [
+            {
+              "stress": "moderate",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.7876479999999999,
+              "regret": 0.015488000000000057
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.853824,
+              "regret": 0.007743999999999973
+            },
+            {
+              "stress": "moderate",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.9199999999999999,
+              "regret": 0.0
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.40036302129565504,
+              "regret": 0.03071024350265611
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.508653309495135,
+              "regret": 0.01783758356536702
+            },
+            {
+              "stress": "sensitivity",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.616943597694615,
+              "regret": 0.012958446329780493
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.0,
+              "mean_arrival_share": 0.5151060623936549,
+              "regret": 0.027603604448690477
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 0.5,
+              "mean_arrival_share": 0.6284973821210996,
+              "regret": 0.01704763030263734
+            },
+            {
+              "stress": "severe",
+              "shared_weight": 1.0,
+              "mean_arrival_share": 0.7418887018485446,
+              "regret": 0.008084224712347376
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
