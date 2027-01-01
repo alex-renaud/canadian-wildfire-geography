@@ -1,0 +1,40 @@
+{
+  "region": "nl",
+  "segments": 44484,
+  "components": 21,
+  "largest_segments": 40820,
+  "attributes": {
+    "TRAFFICDIR": {
+      "Unknown": 44484
+    },
+    "NBRLANES": {
+      "1.0": 1527,
+      "2.0": 42235,
+      "3.0": 247,
+      "4.0": 395,
+      "5.0": 80
+    },
+    "SPEED": {
+      "-1.0": 44484
+    },
+    "CLOSING": {
+      "Unknown": 44484
+    },
+    "ROADCLASS": {
+      "Alleyway / Lane": 4,
+      "Arterial": 19,
+      "Collector": 12984,
+      "Expressway / Highway": 7247,
+      "Freeway": 465,
+      "Local / Strata": 108,
+      "Local / Street": 22774,
+      "Local / Unknown": 87,
+      "Ramp": 724,
+      "Resource / Recreation": 63,
+      "Service Lane": 9
+    }
+  },
+  "ferry_layer_present": true,
+  "ferry_segments": 32,
+  "ferries_both_endpoints_on_road": 19
+}

@@ -1,0 +1,56 @@
+{
+  "region": "pe",
+  "segments": 19465,
+  "components": 7,
+  "largest_segments": 19456,
+  "attributes": {
+    "TRAFFICDIR": {
+      "Both directions": 18030,
+      "Opposite direction": 105,
+      "Same direction": 1329,
+      "Unknown": 1
+    },
+    "NBRLANES": {
+      "-1": 1,
+      "1": 5089,
+      "2": 14117,
+      "3": 177,
+      "4": 81
+    },
+    "SPEED": {
+      "-1": 3821,
+      "15": 415,
+      "20": 26,
+      "25": 34,
+      "30": 474,
+      "40": 3564,
+      "50": 1733,
+      "60": 1138,
+      "70": 1641,
+      "80": 5992,
+      "90": 627
+    },
+    "CLOSING": {
+      "None": 13730,
+      "Summer": 1,
+      "Unknown": 3331,
+      "Winter": 2403
+    },
+    "ROADCLASS": {
+      "Alleyway / Lane": 2,
+      "Arterial": 1272,
+      "Collector": 5459,
+      "Expressway / Highway": 194,
+      "Local / Strata": 3522,
+      "Local / Street": 6329,
+      "Local / Unknown": 1675,
+      "Ramp": 146,
+      "Resource / Recreation": 242,
+      "Service Lane": 618,
+      "Unknown": 6
+    }
+  },
+  "ferry_layer_present": true,
+  "ferry_segments": 2,
+  "ferries_both_endpoints_on_road": 0
+}

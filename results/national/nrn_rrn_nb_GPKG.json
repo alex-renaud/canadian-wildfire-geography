@@ -1,0 +1,61 @@
+{
+  "region": "nb",
+  "segments": 69714,
+  "components": 11,
+  "largest_segments": 69090,
+  "attributes": {
+    "TRAFFICDIR": {
+      "Both directions": 64068,
+      "Opposite direction": 1913,
+      "Same direction": 3733
+    },
+    "NBRLANES": {
+      "-1": 11,
+      "1": 12550,
+      "2": 55615,
+      "3": 895,
+      "4": 604,
+      "5": 34,
+      "6": 5
+    },
+    "SPEED": {
+      "-1": 29840,
+      "10": 30,
+      "15": 36,
+      "20": 152,
+      "25": 73,
+      "30": 1521,
+      "35": 21,
+      "40": 1860,
+      "50": 19361,
+      "60": 3390,
+      "70": 2548,
+      "80": 7133,
+      "90": 1145,
+      "100": 970,
+      "110": 1634
+    },
+    "CLOSING": {
+      "None": 1933,
+      "Summer": 2,
+      "Unknown": 67779
+    },
+    "ROADCLASS": {
+      "Alleyway / Lane": 7,
+      "Arterial": 441,
+      "Collector": 6626,
+      "Expressway / Highway": 2031,
+      "Freeway": 1168,
+      "Local / Strata": 10,
+      "Local / Street": 44939,
+      "Local / Unknown": 8700,
+      "Ramp": 1930,
+      "Resource / Recreation": 3638,
+      "Service Lane": 205,
+      "Unknown": 19
+    }
+  },
+  "ferry_layer_present": true,
+  "ferry_segments": 12,
+  "ferries_both_endpoints_on_road": 11
+}

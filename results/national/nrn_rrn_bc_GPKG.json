@@ -1,0 +1,42 @@
+{
+  "region": "bc",
+  "segments": 263584,
+  "components": 96,
+  "largest_segments": 207066,
+  "attributes": {
+    "TRAFFICDIR": {
+      "Unknown": 263584
+    },
+    "NBRLANES": {
+      "1.0": 18425,
+      "2.0": 237452,
+      "3.0": 2306,
+      "4.0": 5268,
+      "5.0": 51,
+      "6.0": 82
+    },
+    "SPEED": {
+      "-1.0": 263584
+    },
+    "CLOSING": {
+      "Unknown": 263575,
+      "Winter": 9
+    },
+    "ROADCLASS": {
+      "Alleyway / Lane": 12084,
+      "Arterial": 18923,
+      "Collector": 30309,
+      "Expressway / Highway": 9741,
+      "Freeway": 1843,
+      "Local / Strata": 15179,
+      "Local / Street": 157655,
+      "Local / Unknown": 3701,
+      "Ramp": 3686,
+      "Resource / Recreation": 6873,
+      "Service Lane": 3590
+    }
+  },
+  "ferry_layer_present": true,
+  "ferry_segments": 56,
+  "ferries_both_endpoints_on_road": 53
+}

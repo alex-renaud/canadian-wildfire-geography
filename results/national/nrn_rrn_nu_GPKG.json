@@ -1,0 +1,35 @@
+{
+  "region": "nu",
+  "segments": 5137,
+  "components": 64,
+  "largest_segments": 732,
+  "attributes": {
+    "TRAFFICDIR": {
+      "Both directions": 4540,
+      "Opposite direction": 10,
+      "Same direction": 7,
+      "Unknown": 580
+    },
+    "NBRLANES": {
+      "-1": 5137
+    },
+    "SPEED": {
+      "-1": 5026,
+      "30": 111
+    },
+    "CLOSING": {
+      "None": 308,
+      "Unknown": 4829
+    },
+    "ROADCLASS": {
+      "Collector": 135,
+      "Local / Street": 252,
+      "Local / Unknown": 30,
+      "Service Lane": 67,
+      "Unknown": 4653
+    }
+  },
+  "ferry_layer_present": false,
+  "ferry_segments": 0,
+  "ferries_both_endpoints_on_road": 0
+}

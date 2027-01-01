@@ -1,0 +1,34 @@
+{
+  "region": "nt",
+  "segments": 8540,
+  "components": 59,
+  "largest_segments": 6910,
+  "attributes": {
+    "TRAFFICDIR": {
+      "Unknown": 8540
+    },
+    "NBRLANES": {
+      "-1": 8540
+    },
+    "SPEED": {
+      "-1": 8540
+    },
+    "CLOSING": {
+      "Summer": 294,
+      "Unknown": 8246
+    },
+    "ROADCLASS": {
+      "Alleyway / Lane": 223,
+      "Expressway / Highway": 981,
+      "Local / Unknown": 5377,
+      "Ramp": 3,
+      "Resource / Recreation": 1219,
+      "Service Lane": 55,
+      "Unknown": 344,
+      "Winter": 338
+    }
+  },
+  "ferry_layer_present": true,
+  "ferry_segments": 3,
+  "ferries_both_endpoints_on_road": 3
+}

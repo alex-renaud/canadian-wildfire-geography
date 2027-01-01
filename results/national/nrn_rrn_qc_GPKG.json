@@ -1,0 +1,40 @@
+{
+  "region": "qc",
+  "segments": 440398,
+  "components": 60,
+  "largest_segments": 437120,
+  "attributes": {
+    "TRAFFICDIR": {
+      "Unknown": 440398
+    },
+    "NBRLANES": {
+      "1.0": 9247,
+      "2.0": 427220,
+      "3.0": 2118,
+      "4.0": 1798,
+      "5.0": 12,
+      "6.0": 3
+    },
+    "SPEED": {
+      "-1.0": 440398
+    },
+    "CLOSING": {
+      "Unknown": 440392,
+      "Winter": 6
+    },
+    "ROADCLASS": {
+      "Arterial": 33829,
+      "Collector": 95531,
+      "Expressway / Highway": 20888,
+      "Freeway": 10511,
+      "Local / Street": 266713,
+      "Ramp": 8031,
+      "Rapid Transit": 34,
+      "Resource / Recreation": 4486,
+      "Service Lane": 375
+    }
+  },
+  "ferry_layer_present": true,
+  "ferry_segments": 44,
+  "ferries_both_endpoints_on_road": 35
+}
