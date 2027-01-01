@@ -1,0 +1,105 @@
+{
+  "scope": "workbook detector passage counts; workbook clock UTC offset unverified",
+  "directional_sum_reconciliations": 32,
+  "four_hour_windows": {
+    "2024-07-22T22": {
+      "50160010": {
+        "direction": "Westbound",
+        "hourly": [
+          826,
+          831,
+          748,
+          746
+        ],
+        "sum": 3151,
+        "mean_vph": 787.75,
+        "matched_2024_routine_sum": 139,
+        "matched_2023_routine_sum": 137
+      },
+      "50160210": {
+        "direction": "Eastbound",
+        "hourly": [
+          57,
+          48,
+          39,
+          34
+        ],
+        "sum": 178,
+        "mean_vph": 44.5,
+        "matched_2024_routine_sum": 364,
+        "matched_2023_routine_sum": 293
+      }
+    },
+    "2024-07-22T23": {
+      "50160010": {
+        "direction": "Westbound",
+        "hourly": [
+          831,
+          748,
+          746,
+          719
+        ],
+        "sum": 3044,
+        "mean_vph": 761,
+        "matched_2024_routine_sum": 105,
+        "matched_2023_routine_sum": 103
+      },
+      "50160210": {
+        "direction": "Eastbound",
+        "hourly": [
+          48,
+          39,
+          34,
+          135
+        ],
+        "sum": 256,
+        "mean_vph": 64,
+        "matched_2024_routine_sum": 237,
+        "matched_2023_routine_sum": 177
+      }
+    },
+    "2024-07-23T00": {
+      "50160010": {
+        "direction": "Westbound",
+        "hourly": [
+          748,
+          746,
+          719,
+          553
+        ],
+        "sum": 2766,
+        "mean_vph": 691.5,
+        "matched_2024_routine_sum": 91,
+        "matched_2023_routine_sum": 86
+      },
+      "50160210": {
+        "direction": "Eastbound",
+        "hourly": [
+          39,
+          34,
+          135,
+          206
+        ],
+        "sum": 414,
+        "mean_vph": 103.5,
+        "matched_2024_routine_sum": 146,
+        "matched_2023_routine_sum": 122
+      }
+    }
+  },
+  "same_incident_chronological_check": {
+    "first_two_hours_mean_vph": 789.5,
+    "last_two_hourly_counts": [
+      746,
+      719
+    ],
+    "frozen_rate_mae_vph": 57.0,
+    "routine_profile_mae_vph": 710.5,
+    "next_three_hourly_counts": [
+      553,
+      8,
+      16
+    ],
+    "frozen_tail_mae_vph": 597.1666666666666
+  }
+}

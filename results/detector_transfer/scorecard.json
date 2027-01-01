@@ -1,0 +1,82 @@
+{
+  "training_event": "glass",
+  "holdout_event": "silverado",
+  "training_intervals": 5613,
+  "holdout_intervals": 4224,
+  "metrics": {
+    "flow": {
+      "glass_median_ratio": 0.96774194,
+      "glass_empirical_5_95_band": [
+        0.72,
+        1.26780976
+      ],
+      "silverado_median_ratio": 0.9418188,
+      "holdout": {
+        "all": {
+          "intervals": 4224,
+          "routine_mae": 93.79673295,
+          "glass_adjusted_mae": 83.10511516,
+          "share_in_glass_empirical_band": 0.94483902,
+          "median_ratio": 0.9418188
+        },
+        "N": {
+          "intervals": 1987,
+          "routine_mae": 90.82586814,
+          "glass_adjusted_mae": 77.76268649,
+          "share_in_glass_empirical_band": 0.94464016,
+          "median_ratio": 0.93900482
+        },
+        "S": {
+          "intervals": 2237,
+          "routine_mae": 96.43558337,
+          "glass_adjusted_mae": 87.85049101,
+          "share_in_glass_empirical_band": 0.94501565,
+          "median_ratio": 0.94468085
+        }
+      }
+    },
+    "speed": {
+      "glass_median_ratio": 0.9880597,
+      "glass_empirical_5_95_band": [
+        0.93588299,
+        1.03920903
+      ],
+      "silverado_median_ratio": 0.97127318,
+      "holdout": {
+        "all": {
+          "intervals": 4224,
+          "routine_mae": 6.87445919,
+          "glass_adjusted_mae": 6.28640418,
+          "share_in_glass_empirical_band": 0.71803977,
+          "median_ratio": 0.97127318
+        },
+        "N": {
+          "intervals": 1987,
+          "routine_mae": 7.22467485,
+          "glass_adjusted_mae": 6.64254375,
+          "share_in_glass_empirical_band": 0.70659285,
+          "median_ratio": 0.97108067
+        },
+        "S": {
+          "intervals": 2237,
+          "routine_mae": 6.56338252,
+          "glass_adjusted_mae": 5.97006563,
+          "share_in_glass_empirical_band": 0.72820742,
+          "median_ratio": 0.97146933
+        }
+      }
+    }
+  },
+  "influence": {
+    "flow": {
+      "leave_one_detector_out_delta_mae_min": -11.82283777,
+      "leave_one_detector_out_delta_mae_max": -9.63549934,
+      "detector_weighted_delta_mae": -10.29978603
+    },
+    "speed": {
+      "leave_one_detector_out_delta_mae_min": -0.62974977,
+      "leave_one_detector_out_delta_mae_max": -0.5641905,
+      "detector_weighted_delta_mae": -0.58655421
+    }
+  }
+}

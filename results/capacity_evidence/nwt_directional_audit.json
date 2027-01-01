@@ -1,0 +1,112 @@
+{
+  "source": "https://opendata.gov.nt.ca/dataset/permanent-counter-data",
+  "input_sha256": {
+    "2-32.xlsx": "46c61e2e156a6f85abae39ba31db33f9153f95c396a2c5ee5447cd9f45f8cd06",
+    "5-1.xlsx": "adf1d783186593993f6a6a1da1bde11b359e15ca5157b9d468c5f9837bda0f39",
+    "permanent-traffic-counter-data-dictionary.docx": "03d0aba04ac1802829c4f2b3afcad6908e9860d0c0dbef622f6e45e83fe2d412"
+  },
+  "event_dates": [
+    "2023-08-12",
+    "2023-08-13",
+    "2023-08-14"
+  ],
+  "compared_station_hours": 144,
+  "matching_station_hours": 142,
+  "channel_names_unmapped_to_compass": true,
+  "time_basis": "hour as published; no time-zone conversion",
+  "same_detector_cross_export_check_not_independent_ground_truth": true,
+  "capacity_estimated": false,
+  "station_results": {
+    "2-32": {
+      "compared_station_hours": 72,
+      "matching_station_hours": 70,
+      "mismatched_hours": [
+        {
+          "date": "2023-08-13",
+          "station": "2-32",
+          "hour_as_published": 16,
+          "left_vehicles": 109,
+          "right_vehicles": 106,
+          "permanent_counter_total": 215,
+          "hourly_workbook_vehicles": 214,
+          "permanent_minus_hourly": 1
+        },
+        {
+          "date": "2023-08-13",
+          "station": "2-32",
+          "hour_as_published": 17,
+          "left_vehicles": 358,
+          "right_vehicles": 118,
+          "permanent_counter_total": 476,
+          "hourly_workbook_vehicles": 477,
+          "permanent_minus_hourly": -1
+        }
+      ],
+      "daily_permanent_minus_hourly": {
+        "2023-08-12": 0,
+        "2023-08-13": 0,
+        "2023-08-14": 0
+      },
+      "peak_combined_hour": {
+        "date": "2023-08-13",
+        "station": "2-32",
+        "hour_as_published": 18,
+        "left_vehicles": 517,
+        "right_vehicles": 67,
+        "permanent_counter_total": 584,
+        "hourly_workbook_vehicles": 584,
+        "permanent_minus_hourly": 0
+      },
+      "preceding_week": {
+        "Left": {
+          "hours": 168,
+          "positive_volume_hours": 165
+        },
+        "Right": {
+          "hours": 168,
+          "positive_volume_hours": 166
+        }
+      },
+      "channel_diagnostics": []
+    },
+    "5-1": {
+      "compared_station_hours": 72,
+      "matching_station_hours": 72,
+      "mismatched_hours": [],
+      "daily_permanent_minus_hourly": {
+        "2023-08-12": 0,
+        "2023-08-13": 0,
+        "2023-08-14": 0
+      },
+      "peak_combined_hour": {
+        "date": "2023-08-12",
+        "station": "5-1",
+        "hour_as_published": 21,
+        "left_vehicles": 0,
+        "right_vehicles": 167,
+        "permanent_counter_total": 167,
+        "hourly_workbook_vehicles": 167,
+        "permanent_minus_hourly": 0
+      },
+      "preceding_week": {
+        "Left": {
+          "hours": 168,
+          "positive_volume_hours": 0
+        },
+        "Right": {
+          "hours": 168,
+          "positive_volume_hours": 168
+        }
+      },
+      "channel_diagnostics": [
+        {
+          "channel": "Left",
+          "flag": "all_zero_event_channel_substantive_coverage_unconfirmed",
+          "event_rows": 72,
+          "zero_records_present": true,
+          "prior_week_positive_hours": 0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "station": "50160010",
+    "month": "2023-07",
+    "month_name": "July 2023",
+    "file": "jasper-50160010-2023Jul.xlsx",
+    "sha256": "fd203b5e7eb3b059520f20aaf03c7923e347e6a72c7728859b2ef3bfd3a573c1",
+    "url": "https://www.transportation.alberta.ca/mapping/2023/ATR/Jul2023/50160010.xlsx"
+  },
+  {
+    "station": "50160010",
+    "month": "2024-07",
+    "month_name": "July 2024",
+    "file": "jasper-50160010-2024Jul.xlsx",
+    "sha256": "3035f24d8f3bbc3ead5d3c1d18d4ff277d250bc17b907aae5849608414b68283",
+    "url": "https://www.transportation.alberta.ca/mapping/2024/ATR/Jul2024/50160010.xlsx"
+  },
+  {
+    "station": "50160010",
+    "month": "2024-06",
+    "month_name": "June 2024",
+    "file": "jasper-50160010-2024Jun.xlsx",
+    "sha256": "78b3122240c075a5d01e10a233ec610d5087a9cafd813a355555798336a14a81",
+    "url": "https://www.transportation.alberta.ca/mapping/2024/ATR/Jun2024/50160010.xlsx"
+  },
+  {
+    "station": "50160210",
+    "month": "2023-07",
+    "month_name": "July 2023",
+    "file": "jasper-50160210-2023Jul.xlsx",
+    "sha256": "073d1caed54bc9478e772753dd72db5020bdc0f17d6d84dc03c7ba5950376c0d",
+    "url": "https://www.transportation.alberta.ca/mapping/2023/ATR/Jul2023/50160210.xlsx"
+  },
+  {
+    "station": "50160210",
+    "month": "2024-07",
+    "month_name": "July 2024",
+    "file": "jasper-50160210-2024Jul.xlsx",
+    "sha256": "2a490700163bf6019a0a164611cd9935f09b116e9abb1a13766428a57b2a1200",
+    "url": "https://www.transportation.alberta.ca/mapping/2024/ATR/Jul2024/50160210.xlsx"
+  },
+  {
+    "station": "50160210",
+    "month": "2024-06",
+    "month_name": "June 2024",
+    "file": "jasper-50160210-2024Jun.xlsx",
+    "sha256": "c6166664a46f0218c67b3f60e6532bdc9c868a812eca37347cdd057d2374f40b",
+    "url": "https://www.transportation.alberta.ca/mapping/2024/ATR/Jun2024/50160210.xlsx"
+  }
+]

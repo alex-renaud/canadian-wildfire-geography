@@ -1,0 +1,54 @@
+{
+  "inputs": {
+    "2022-raw-data.xlsx": {
+      "bytes": 7834649,
+      "sha256": "061ba66f6468205d66dd557538cabe286a05b0d154fd24c4ca2ceec6b5f743e2"
+    },
+    "2023-raw-data.xlsx": {
+      "bytes": 7632366,
+      "sha256": "15c35e85a8a5f98497e34fb752af98a43f0c1a6e483bba248c21d09f5d896db6"
+    },
+    "drivebc_events_hist_2021.csv": {
+      "bytes": 160621933,
+      "sha256": "a0fade8903caeab8e3fdd85d054a198e3e7d05943f42e1caf1c3d2e5b95a854c"
+    }
+  },
+  "drivebc": {
+    "snapshot_rows": 204497,
+    "snapshot_rows_by_start_year": {
+      "2020": 4,
+      "2021": 171321,
+      "2022": 33172
+    },
+    "curated_event_ids": 3,
+    "curated_snapshots_by_event": {
+      "drivebc.ca/DBC-31053": 20,
+      "drivebc.ca/DBC-31060": 25,
+      "drivebc.ca/DBC-31418": 10
+    }
+  },
+  "outputs": {
+    "nwt_hourly.csv": {
+      "bytes": 473544,
+      "sha256": "770b4233bdf884beac3dff3124e266894adec3c2eb8febc53918edea1045a40a",
+      "data_rows": 5760
+    },
+    "nwt_daily.csv": {
+      "bytes": 20089,
+      "sha256": "f961723adf861a11045a355cfff010898a41c74f4df9d78c57ced99c5ae69c2c",
+      "data_rows": 240
+    },
+    "nwt_event_comparisons.csv": {
+      "bytes": 1736,
+      "sha256": "a5053fbfa96af1dc67d2440e1f5034d6785e98e3f01449871b745ae1e66d5418",
+      "data_rows": 24
+    },
+    "drivebc_curated_snapshots.csv": {
+      "bytes": 16434,
+      "sha256": "0ff022e8afbad3663948262900e78c98975959b7c0aa0c9371686d8ed724f913",
+      "data_rows": 55
+    }
+  },
+  "complete_station_days_reconciled": 195,
+  "event_complete_station_days": 15
+}

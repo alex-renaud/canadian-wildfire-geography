@@ -1,0 +1,20 @@
+[
+  {
+    "event": "glass",
+    "event_first_day": "2020-09-28",
+    "file": "glass.xlsx",
+    "data_doi": "10.5281/zenodo.7483487",
+    "license": "CC BY 4.0",
+    "sha256": "fcafd4149246b1e6ea4ea6020245f670ded4901a9e26b01afd6b3f2ada5dabf5",
+    "download": "https://zenodo.org/records/7483487/files/data.xlsx?download=1"
+  },
+  {
+    "event": "silverado",
+    "event_first_day": "2020-10-26",
+    "file": "silverado.xlsx",
+    "data_doi": "10.5281/zenodo.16094903",
+    "license": "CC BY 4.0",
+    "sha256": "28cce0b5bbc87ef651202bdce247fcbbf805f3345af159aeae15e050f14172cc",
+    "download": "https://zenodo.org/records/16094903/files/data.xlsx?download=1"
+  }
+]

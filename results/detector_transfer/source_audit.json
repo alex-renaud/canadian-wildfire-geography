@@ -1,0 +1,17 @@
+{
+  "glass": {
+    "event_rows_below_baseline_flow_floor": 912,
+    "excluded_detector_health": 525,
+    "matched_detectors": 25,
+    "matched_event_rows": 5613,
+    "source_rows": 86400
+  },
+  "silverado": {
+    "event_rows_below_baseline_flow_floor": 169,
+    "event_rows_without_two_routine_days": 284,
+    "excluded_detector_health": 422,
+    "matched_detectors": 17,
+    "matched_event_rows": 4224,
+    "source_rows": 15552
+  }
+}
