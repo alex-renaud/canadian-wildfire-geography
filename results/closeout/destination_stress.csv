@@ -1,0 +1,7 @@
+region,destination,condition,mean_fraction_served,no_route_share
+ab,Hinton,available,0.2897505903818228,0.697
+ab,Hinton,unavailable_no_alternative,0.0,1.0
+bc,Kamloops,available,0.08743810996911598,0.0
+bc,Kamloops,unavailable_no_alternative,0.0,1.0
+nt,Hay River,available,0.0,0.697
+nt,Hay River,unavailable_no_alternative,0.0,1.0
